@@ -46,12 +46,12 @@ ABOUT = ("About This Website", "Who runs this website, where its information com
 <h2 id="who">Who we are</h2>
 <p>This website presents The Forestia Chikhali, a residential project by Splendid Prestige Pro LLP on Dehu-Alandi Road, Chikhali, Pune. It is a marketing website that collects enquiries for the project's sales team, who help buyers with the cost sheet, floor plans and site visits.</p>
 <h2 id="sources">Where the information comes from</h2>
-<ul><li>Carpet areas, home types, amenities, plans and distances come from the developer's brochure shared with the sales team. Total values come from the developer's cost sheet and are subject to change without notice.</li>
+<ul><li>Carpet areas, home types, amenities, plans and distances come from the developer's brochure shared with the sales team. Total values come from the developer's cost sheet.</li>
 <li>Calculations, such as room areas and the sale area at 40% loading, are our own arithmetic on the printed figures and are labelled as such.</li>
 <li>Locality information points to live map links. We do not state distances or travel times we have not verified.</li>
 <li>We do not publish reviews or testimonials that we cannot verify. Items that are not yet confirmed, such as the possession date, are marked as such.</li></ul>
 <h2 id="accuracy">Keeping it accurate</h2>
-<p>Every page shows when it was last updated. Plans, specifications, amenities and prices change with approvals, so ask the sales team for the current cost sheet before you decide, and verify the project's registration on <a href="https://maharera.maharashtra.gov.in/" target="_blank" rel="noopener">MahaRERA</a>.</p>
+<p>Every page shows when it was last updated. Ask the sales team for the current cost sheet before you decide, and verify the project's registration on <a href="https://maharera.maharashtra.gov.in/" target="_blank" rel="noopener">MahaRERA</a>.</p>
 <h2 id="corrections">Corrections and contact</h2>
 <p>If you spot an error, tell us through the Enquire form on the <a href="/#contact">home page</a> and we will check and correct it. Our <a href="/privacy-policy/">Privacy Policy</a> and <a href="/cookie-policy/">Cookie Policy</a> explain how we handle your details.</p>
 """)

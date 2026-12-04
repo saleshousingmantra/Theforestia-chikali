@@ -125,7 +125,7 @@ FAQ = [
      "The Forestia offers 2 BHK and 3 BHK homes, plus retail shops. The total carpet area is 741 to 779 sq ft for the 2 BHK and 903 to 904 sq ft for the 3 BHK, which includes the sit-out and dry balcony. The flat carpet area as per RERA is 649 to 687 sq ft for the 2 BHK and 814 sq ft for the 3 BHK.",
      "/blog/the-forestia/the-forestia-floor-plans/", "See the home types and areas."),
     ("What is the price of a flat at The Forestia?",
-     "On the developer's cost sheet the total package is " + inr(6420384) + " for the 741 sq ft 2 BHK, " + inr(6446256) + " for the 744 sq ft 2 BHK, " + inr(6748096) + " for the 779 sq ft 3 BHK and " + inr(7826096) + " for the 904 sq ft 3 BHK. Rates are subject to change without notice, so ask for the current cost sheet in writing.",
+     "On the developer's cost sheet the total package is " + inr(6420384) + " for the 741 sq ft 2 BHK, " + inr(6446256) + " for the 744 sq ft 2 BHK, " + inr(6748096) + " for the 779 sq ft 3 BHK and " + inr(7826096) + " for the 904 sq ft 3 BHK.",
      "/blog/the-forestia/the-forestia-price-and-cost-sheet/", "How to read the cost sheet."),
     ("What is the RERA number of The Forestia?",
      "The MahaRERA registration number is PM1260002602656. Verify it on the MahaRERA website before paying any token.",

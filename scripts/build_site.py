@@ -209,9 +209,6 @@ def footer(blog=False):
         cta = f'''<div class="footer-cta"><a href="{TEL}" data-config-phone data-open-modal data-intent="call" class="btn btn-gold btn-sm">{ic("phone")}Call Now</a>
 <button type="button" class="btn btn-outline-light btn-sm" data-open-modal data-intent="whatsapp">{ic("whatsapp")}WhatsApp</button>
 <button type="button" class="btn btn-outline-light btn-sm" data-open-modal>{ic("file")}Brochure</button></div>'''
-    disc = ("Plans, specifications, amenities and prices are indicative and subject to change as per approvals. "
-            "Map links, distances and travel times are approximate. This website is marketing material for the project." if not blog else
-            "Information in these guides is indicative and for general guidance only. Plans, specifications, amenities and prices are subject to change as per approvals. Map links and distances are approximate.")
     return f"""<footer class="site-footer"><div class="container footer-inner">
 {brand("footer-brand")}
 <p class="footer-tag">by {DEV}</p>
@@ -220,7 +217,6 @@ def footer(blog=False):
 <nav class="footer-links" aria-label="Footer">{links}</nav>
 {cta}
 <a class="footer-rera txt" href="https://maharera.maharashtra.gov.in/" target="_blank" rel="noopener"><span><small>{ic("shield")}MahaRERA Reg. No.</small><strong>{RERA_NO}</strong><small class="rera-site">maharera.maharashtra.gov.in</small></span></a>
-<p class="disclaimer"><strong>Disclaimer:</strong> {disc}</p>
 <p class="copy">&copy; <span id="year">2026</span> {NAME}. All rights reserved.</p>
 </div></footer>"""
 
@@ -331,7 +327,7 @@ def cost_table():
     """Cost sheet as supplied by the developer: home type, total carpet area and total value only."""
     trs = "".join(f"<tr><td>{k}</td><td>{a:,} sq ft</td><td>{inr(v)}</td></tr>" for k, a, v in COST)
     return ('<div class="table-wrap cost-wrapper"><table class="tbl cost-tbl"><thead><tr><th>Home</th><th>Total carpet area</th><th>Total value</th></tr></thead>'
-            f"<tbody>{trs}</tbody></table></div><p class=\"note light\">Total values are from the developer's cost sheet and are subject to change without notice. Ask the sales team for the current cost sheet.</p>")
+            f"<tbody>{trs}</tbody></table></div>")
 
 
 def room_table(k):
@@ -415,7 +411,7 @@ def price_products():
             continue
         vals = [r[2] for r in rows]
         out.append({"@type": "Product", "@id": DOMAIN + "/#product-" + kind.split()[0] + "-bhk", "name": f"{kind} at {SHORT}", "category": "Apartment",
-                    "description": f"{kind} home at {NAME}, {', '.join(str(r[1]) for r in rows)} sq ft total carpet area. Prices are the total value from the developer's cost sheet and are subject to change without notice.",
+                    "description": f"{kind} home at {NAME}, {', '.join(str(r[1]) for r in rows)} sq ft total carpet area..",
                     "url": DOMAIN + "/#configurations", "image": [OG], "brand": {"@type": "Brand", "name": NAME},
                     "offers": {"@type": "AggregateOffer", "priceCurrency": "INR", "lowPrice": str(min(vals)), "highPrice": str(max(vals)), "offerCount": len(rows),
                                "offers": [{"@type": "Offer", "name": f"{r[0]}, {r[1]} sq ft total carpet area", "price": str(r[2]), "priceCurrency": "INR",
@@ -517,7 +513,6 @@ def home():
 
 <section class="section tight promo" id="offers-ads" aria-label="The Forestia advertisements"><div class="container">
   <ul class="promo-row rv" aria-label="{NAME} advertisements">{promo}</ul>
-  <p class="note promo-note">Total values are from the developer's cost sheet and are subject to change without notice.</p>
 </div></section>
 
 <section class="section tight" id="highlights" aria-labelledby="hlTitle"><div class="container">
@@ -535,7 +530,7 @@ def home():
   <p class="lead light rv">Two home types: 2 BHK of 741 to 779 sq.ft. and 3 BHK of 903 to 904 sq.ft. total carpet area. Ask the sales team for the current cost sheet.</p>
   <div class="price-list">{cards}</div>
   <div class="cost-wrap rv">{cost_table()}</div>
-  <p class="note light rv">*Total carpet area includes the sit-out and dry balcony; the flat carpet area as per RERA is shown separately. Areas are as printed on the developer's unit plans. Total values are from the developer's cost sheet and are subject to change without notice. <a href="/blog/the-forestia/the-forestia-price-and-cost-sheet/">How to read the cost sheet</a> &middot; <a href="/blog/the-forestia/2-bhk-flats-in-chikhali-pune/">2 BHK</a> &middot; <a href="/blog/the-forestia/3-bhk-flats-in-chikhali-pune/">3 BHK</a></p>
+  <p class="note light rv">*Total carpet area includes the sit-out and dry balcony; the flat carpet area as per RERA is shown separately. Areas are as printed on the developer's unit plans. <a href="/blog/the-forestia/the-forestia-price-and-cost-sheet/">How to read the cost sheet</a> &middot; <a href="/blog/the-forestia/2-bhk-flats-in-chikhali-pune/">2 BHK</a> &middot; <a href="/blog/the-forestia/3-bhk-flats-in-chikhali-pune/">3 BHK</a></p>
 </div></section>
 
 <section class="section alt" id="overview" aria-labelledby="overviewTitle"><div class="container">

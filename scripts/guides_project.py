@@ -49,7 +49,7 @@ g("the-forestia-price-and-cost-sheet", "project",
    "Ask what is inside the price: taxes, parking, maintenance deposit and club charges."],
   """
 <h2 id="price-status">What we know about the price</h2>
-<p>The developer's cost sheet gives the total value of each home. The table shows the home type, the total carpet area and the total value. Rates are subject to change without notice, so ask the relationship manager for the current cost sheet in writing and treat any other figure as indicative. The rest of this page explains how to read a cost sheet like this one.</p>
+<p>The developer's cost sheet gives the total value of each home. The table shows the home type, the total carpet area and the total value. Ask the relationship manager for the cost sheet in writing. The rest of this page explains how to read a cost sheet like this one.</p>
 @@COSTTABLE@@
 <h2 id="areas">Three areas, three different rates</h2>
 @@UNITTABLE@@
@@ -171,7 +171,7 @@ g("the-forestia-amenities", "project",
 <li>Where is each amenity relative to your wing?</li>
 <li>Who runs and maintains the facilities after handover?</li>
 </ul>
-<p class="note">Amenity lists are indicative and follow the sanctioned plans.</p>
+
 """ + CTA)
 
 g("2-bhk-flats-in-chikhali-pune", "project",
