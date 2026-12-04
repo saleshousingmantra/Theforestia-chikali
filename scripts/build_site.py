@@ -330,8 +330,8 @@ def unit_table(keys=None):
 def cost_table():
     """Cost sheet as supplied by the developer: home type, total carpet area and total value only."""
     trs = "".join(f"<tr><td>{k}</td><td>{a:,} sq ft</td><td>{inr(v)}</td></tr>" for k, a, v in COST)
-    return ('<table class="tbl cost-tbl"><thead><tr><th>Home</th><th>Total carpet area</th><th>Total value</th></tr></thead>'
-            f"<tbody>{trs}</tbody></table><p class=\"note\">Total values are from the developer's cost sheet and are subject to change without notice. Ask the sales team for the current cost sheet.</p>")
+    return ('<div class="table-wrap cost-wrapper"><table class="tbl cost-tbl"><thead><tr><th>Home</th><th>Total carpet area</th><th>Total value</th></tr></thead>'
+            f"<tbody>{trs}</tbody></table></div><p class=\"note light\">Total values are from the developer's cost sheet and are subject to change without notice. Ask the sales team for the current cost sheet.</p>")
 
 
 def room_table(k):

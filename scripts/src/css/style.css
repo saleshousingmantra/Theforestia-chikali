@@ -803,3 +803,13 @@ html.js .rv:not(.in) { opacity: 0; transform: translateY(16px); }
 .dt-rows li:last-child { border-bottom: 0; }
 .dt-rows span { min-width: 0; overflow-wrap: anywhere; }
 .dt-rows b { flex: 0 0 auto; color: var(--green); font-weight: 700; white-space: nowrap; }
+
+/* Cost sheet on the green band: fit the screen, dark text on white rows */
+.cost-wrap { max-width: 980px; margin: 18px auto 0; }
+.cost-wrap .table-wrap { overflow-x: auto; }
+.cost-tbl { min-width: 0; width: 100%; font-size: 14px; }
+.cost-tbl th, .cost-tbl td { white-space: normal; padding: 10px; color: var(--ink); background: #fff; }
+.cost-tbl thead th { background: var(--green); color: #fff; }
+.cost-tbl tbody tr:nth-child(even) td { background: #f4f7f4; color: var(--ink); }
+.cost-tbl td:first-child { font-weight: 600; }
+.cost-wrap .note { color: rgba(255,255,255,.85); text-align: left; margin-top: 10px; }
