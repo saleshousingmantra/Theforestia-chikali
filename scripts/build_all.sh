@@ -5,4 +5,5 @@ cd "$(dirname "$0")/.."
 python3 scripts/make_cards.py
 python3 scripts/build_site.py
 bash scripts/optimize.sh
+python3 scripts/relativize.py
 python3 scripts/qa.py | tail -4
