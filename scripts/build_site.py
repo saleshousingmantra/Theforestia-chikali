@@ -464,7 +464,7 @@ def home():
 
     amg = "".join(f'<li>{ic(AMEN_ICONS[a])}{a}</li>' for a in AMEN_ICONS)
     faq = "".join(f'<details><summary>{E(f[0])}{chev}</summary><p>{E(f[1])}' + (f' <a href="{f[2]}">{E(f[3])}</a>' if len(f) > 2 else '') + '</p></details>' for f in FAQ)
-    gl = [x for x in GUIDES if x["slug"] in ("living-in-chikhali-pune", "2-bhk-vs-3-bhk-the-forestia", "the-forestia-price-and-cost-sheet")]
+    gl = [x for x in GUIDES if not x.get("noindex")]   # every live guide, so new releases appear on the home page automatically
     g6 = "".join(f'<button type="button" class="g-item zoom" data-zoom="/images/project/{f}.webp" data-alt="{E(A(IMGS[f][1]), True)}">'
                  f'{img(f"/images/project/{f}.webp", A(IMGS[f][1]), sizes="(min-width: 1024px) 33vw, (min-width: 768px) 45vw, 86vw")}<span class="g-cap"><b>{n:02d}</b>{IMGS[f][0]}</span></button>' for n, f in enumerate(HOME_GALLERY, 1))
     plans_html = "".join(f'<figure class="plan"><button type="button" class="zoom" data-zoom="/images/plans/{f}.webp" data-alt="{E(A(d), True)}" aria-label="Enlarge {E(t, True)}">'
