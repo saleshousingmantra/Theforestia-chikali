@@ -159,6 +159,9 @@ CATS = {
     "plans": ("floor-plans", "Floor plans", "Unit plans, room sizes and carpet-area breakdowns for every home type at The Forestia, Chikhali."),
     "amen": ("amenity-guides", "Amenity guides", "Pool, gyms, rooftop amenities, play zones and utilities at The Forestia, Chikhali, with what to ask about each."),
     "tool": ("calculators", "Calculators", "Home loan EMI and total flat cost calculators for buyers at The Forestia, Chikhali, with illustrative figures only."),
+    "bhk": ("home-types-by-area", "2 and 3 BHK by area", "2 BHK and 3 BHK flats for buyers in Moshi, Talawade, Bhosari, Pimpri Chinchwad and Pune, with The Forestia plans and cost sheet totals."),
+    "budget": ("flats-by-budget", "Flats by budget", "Flats under 65 lakh, 70 lakh, 80 lakh and 1 crore for buyers in Chikhali, Pimpri Chinchwad and Pune, using the developer's cost sheet totals."),
+    "area": ("flats-by-area", "Flats by area", "Flats in Moshi, Talawade, Bhosari, Pimpri Chinchwad and Pune: how The Forestia in Chikhali connects, per the developer's location chart."),
     "topic": ("chikhali-flat-guides", "Chikhali flat guides", "Flats near Talawade IT Park, Bhosari MIDC and Moshi, and an overview of flats in Chikhali, Pune."),
 }
 
@@ -172,3 +175,4 @@ import guides_locality  # noqa: E402,F401
 import guides_tools  # noqa: E402,F401
 import guides_more_a  # noqa: E402,F401
 import guides_more_b  # noqa: E402,F401
+import guides_seo  # noqa: E402,F401

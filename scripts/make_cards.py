@@ -14,7 +14,7 @@ BOLD = next(p for p in ("/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf", "
 MED = next(p for p in ("/usr/share/fonts/opentype/inter/Inter-SemiBold.otf", "/usr/share/fonts/opentype/inter/Inter-Medium.otf") if os.path.exists(p))
 LOGO = Image.open(os.path.join(ROOT, "images/logo/forestia-logo-light.webp")).convert("RGBA")
 W, H = 1200, 630
-CAT_NAME = {"project": "Project guide", "locality": "Locality guide", "buying": "Buying guide", "topic": "Chikhali flat guide", "tool": "Free calculator", "plans": "Floor plans", "amen": "Amenity guide"}
+CAT_NAME = {"project": "Project guide", "locality": "Locality guide", "buying": "Buying guide", "topic": "Chikhali flat guide", "tool": "Free calculator", "plans": "Floor plans", "amen": "Amenity guide", "bhk": "BHK by area", "budget": "Budget guide", "area": "Area guide"}
 
 
 def stat(g):

@@ -305,7 +305,12 @@ def amen_list():
     return "".join(f"<h3>{g}</h3><ul>" + "".join(f"<li>{a}</li>" for a in items) + "</ul>" for g, items in AMEN_GROUPS)
 
 
-CAT_LABEL = {"project": "Project page", "locality": "Locality guide", "buying": "Buying guide", "topic": "Chikhali flat guide", "tool": "Calculator", "plans": "Floor plan guide", "amen": "Amenity guide"}
+def LIVE_CATS():
+    live = {x["cat"] for x in GUIDES}
+    return [c for c in CATS if c in live]
+
+
+CAT_LABEL = {"project": "Project page", "locality": "Locality guide", "buying": "Buying guide", "topic": "Chikhali flat guide", "tool": "Calculator", "plans": "Floor plan guide", "amen": "Amenity guide", "bhk": "BHK by area", "budget": "Budget guide", "area": "Area guide"}
 
 
 def guide_path(g_):
@@ -730,7 +735,7 @@ def listing(path, title, desc, h1, dek, items, filt=False, crumb_name="Guides", 
 
 def sitemap_html():
     path = "/sitemap/"
-    sec = "".join(f'<h2>{CATS[c][1]}</h2><ul>' + "".join(f'<li><a href="{guide_path(x)}">{E(x["title"])}</a></li>' for x in GUIDES if x["cat"] == c) + "</ul>" for c in CATS)
+    sec = "".join(f'<h2>{CATS[c][1]}</h2><ul>' + "".join(f'<li><a href="{guide_path(x)}">{E(x["title"])}</a></li>' for x in GUIDES if x["cat"] == c) + "</ul>" for c in LIVE_CATS())
     ld = [{"@context": "https://schema.org", "@graph": [org(), crumbs([("Home", "/"), ("Site map", path)])]}]
     h = head(f"Site Map | {NAME}", f"All pages of the {NAME} website: home, cost sheet, home types, RERA details, amenities and locality guides.", path, ld, blog=True)
     page = f"""<body class="blog">
@@ -799,7 +804,7 @@ def lastmods(urls):
 
 
 def static_files():
-    urls = ["/", "/blog/"] + [f"/blog/{CATS[c][0]}/" for c in CATS] + [guide_path(x) for x in GUIDES if not x.get("noindex")] + ["/sitemap/", "/about/", "/privacy-policy/", "/cookie-policy/"]
+    urls = ["/", "/blog/"] + [f"/blog/{CATS[c][0]}/" for c in LIVE_CATS()] + [guide_path(x) for x in GUIDES if not x.get("noindex")] + ["/sitemap/", "/about/", "/privacy-policy/", "/cookie-policy/"]
     lm = lastmods(urls)
     w("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{DOMAIN}{u}</loc><lastmod>{lm[u]}</lastmod></url>\n" for u in urls) + "</urlset>\n")
     ks = [("Home", "/"), ("Overview", "/blog/the-forestia/the-forestia-overview/"), ("Price and cost sheet", "/blog/the-forestia/the-forestia-price-and-cost-sheet/"), ("Home types and areas", "/blog/the-forestia/the-forestia-floor-plans/"),
@@ -819,6 +824,12 @@ if __name__ == "__main__":
         guide_page(i, g_)
     listing("/blog/", f"{NAME} Guides | Pune", f"Guides for {NAME}: cost sheet, home types, RERA, amenities, commute, schools, hospitals and buying advice.", f"{NAME} guides", "Project pages, floor plans, amenity and locality guides and buying advice for homes at Chikhali, Pune. Search or filter by topic.", GUIDES, filt=True)
     for c, (slug, name, d) in CATS.items():
+        if c not in LIVE_CATS():      # a category with no live guide yet gets no hub page (it would be an orphan)
+            hub = os.path.join(ROOT, "blog", slug)
+            if os.path.isdir(hub):
+                import shutil
+                shutil.rmtree(hub)
+            continue
         listing(f"/blog/{slug}/", f"{name} | {NAME}", d[:160], f"{name}: {BRAND}", d, [x for x in GUIDES if x["cat"] == c], crumb_name=name, parent=True)
     sitemap_html()
     utility_pages()

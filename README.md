@@ -29,3 +29,6 @@ Facts come from the developer's brochure ("Coffeetable Dec - The Forestia", not 
 
 ## Scheduled guides
 `scripts/blog_schedule.json` lists 20 guides by release date (UTC): 4 per day, 5–9 Dec 2026. The build is date-driven: `bash scripts/build_all.sh` publishes every guide whose date is today or earlier and holds back the rest (no page, hub card, sitemap entry or image until due). Guides are in `scripts/guides_more_a.py` and `guides_more_b.py`; their 500+ word sections are in `guides_more_x.py`. Dry run: `BLOG_DATE=2026-12-09 bash scripts/build_all.sh`, then rebuild without it.
+
+## Search-targeted guides (scripts/guides_seo.py)
+25 guides built from the developer's own numbers, modelled on the Ceratec pseo approach: 2 BHK and 3 BHK by area (Moshi, Talawade, Bhosari, Pimpri Chinchwad, Pune), flats under 65, 70, 80 lakh and 1 crore for Chikhali, Pimpri Chinchwad and Pune, and a flats-by-area page per area. Only home types the project sells get pages; place facts come only from the brochure location chart (otherwise a Google Maps link); prices are cost-sheet totals. Released 10 to 14 Dec 2026 (5 a day) through scripts/blog_schedule.json. A category with no live guide gets no hub page until its first guide is released.
