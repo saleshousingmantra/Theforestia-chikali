@@ -35,9 +35,9 @@ EMI_NOTES = ('<h2 id="formula">How the EMI is worked out</h2><p>The calculator u
 
 g("home-loan-emi-calculator", "tool", "Home Loan EMI Calculator for a Chikhali Flat",
   "Free home loan EMI calculator for a flat at The Forestia, Chikhali or anywhere in Pune: enter price, down payment, rate and tenure. Figures are illustrative.",
-  ["Fill in your total payable, down payment, rate and tenure.", "The default numbers are an example, not a Forestia price: the brochure lists none.",
+  ["Fill in your total payable, down payment, rate and tenure.", "The default numbers are an example; the cost sheet totals for The Forestia are on the price page.",
    "A longer tenure lowers the EMI but raises total interest.", "Your bank's offer will differ."],
-  '<h2 id="calc">Home loan EMI calculator</h2><p>The Forestia brochure lists no prices, so nothing here is pre-filled from it. The starting value is only an example: replace it with the total payable from the written cost sheet. All numbers are illustrative.</p>'
+  '<h2 id="calc">Home loan EMI calculator</h2><p>The starting value is only an example: replace it with the total value from the cost sheet (see the Forestia price page for the listed totals). All numbers are illustrative.</p>'
   '<form class="calc" onsubmit="return false">' + field("c-price", "Home price or total payable (₹), example value", 10000000, "1000") + field("c-down", "Down payment (%)", 20, "1") + field("c-rate", "Interest rate (% a year)", 9, "0.05") + field("c-years", "Loan tenure (years)", 20, "1") +
   '<dl class="out" aria-live="polite"><div><dt>Loan amount</dt><dd id="o-loan"></dd></div><div><dt>Monthly EMI</dt><dd id="o-emi"></dd></div><div><dt>Total interest</dt><dd id="o-int"></dd></div><div><dt>Down payment</dt><dd id="o-down"></dd></div><div><dt>Income at 40% EMI rule</dt><dd id="o-inc"></dd></div></dl></form>'
   '<p class="note">The 40% income figure is a common rule of thumb, not a lender decision. Maintenance, parking and other charges are not included.</p>'
@@ -48,7 +48,7 @@ g("total-flat-cost-calculator", "tool", "Total Flat Cost Calculator: Price Plus 
   "Add the base price, parking, club charges, stamp duty, registration, GST and deposits from your cost sheet to see the total payable and the rate per sq ft.",
   ["Type every line of your written cost sheet.", "Compare the total per sq ft of RERA flat carpet area across projects.",
    "Nothing is pre-filled except example carpet areas from the brochure.", "Charges vary, so use your own cost sheet."],
-  '<h2 id="calc">Total flat cost calculator</h2><p>Add up everything on the cost sheet. We pre-fill no amounts, because the brochure lists no prices and because stamp duty, registration, GST and other charges depend on your case and change over time. Type the amounts from your own cost sheet, then choose an area to divide by.</p>'
+  '<h2 id="calc">Total flat cost calculator</h2><p>Add up everything on the cost sheet. We pre-fill no amounts, because stamp duty, registration, GST and other charges depend on your case and change over time. Type the amounts from your own cost sheet, then choose an area to divide by.</p>'
   '<form class="calc" onsubmit="return false">' + field("k-base", "Base price (₹)", 0, "1000") + field("k-floor", "Floor rise and other price add-ons (₹)", 0, "1000") + field("k-park", "Parking (₹)", 0, "1000") + field("k-club", "Club and amenity charges (₹)", 0, "1000") +
   field("k-stamp", "Stamp duty (₹)", 0, "1000") + field("k-reg", "Registration (₹)", 0, "1000") + field("k-gst", "GST where applicable (₹)", 0, "1000") + field("k-other", "Maintenance deposit and other charges (₹)", 0, "1000") +
   '<div class="cf"><label for="c-area-pick">Fill the area from a printed plan</label><select id="c-area-pick"><option value="">Choose an area</option><option value="649.2">2 BHK, RERA flat carpet 649.2 sq ft</option><option value="651.5">2 BHK, RERA flat carpet 651.5 sq ft</option><option value="686.6">2 BHK, RERA flat carpet 686.6 sq ft</option><option value="813.8">3 BHK, RERA flat carpet 813.8 sq ft</option></select></div>'
@@ -61,7 +61,7 @@ g("total-flat-cost-calculator", "tool", "Total Flat Cost Calculator: Price Plus 
 # ---------------------------------------------------------------- buyer-process topic pages
 g("the-forestia-brochure", "topic", "The Forestia Brochure: What It Shows and What It Leaves Out",
   "What the Forestia Chikhali brochure contains, from project facts and unit plans to the location chart, and the details it does not give that you should ask for.",
-  ["The brochure covers project facts, amenities, unit plans, retail layout and a location chart.", "It gives no prices, MahaRERA number, possession date or map coordinates.",
+  ["The brochure covers project facts, amenities, unit plans, retail layout and a location chart.", "It gives no possession date or map coordinates; prices and the MahaRERA number come from the developer's cost sheet.",
    "Two printed details need confirming: a plan titled 3BHK that is a 2 BHK, and a constant dry-balcony figure.", "Ask for the sales team's current brochure and cost sheet in writing."],
   """
 <h2 id="inside">What is inside</h2>
@@ -75,7 +75,7 @@ g("the-forestia-brochure", "topic", "The Forestia Brochure: What It Shows and Wh
 <li><strong>The amenity lists:</strong> grouped on our <a href="/blog/the-forestia/the-forestia-amenities/">amenities page</a>.</li>
 </ul>
 <h2 id="missing">What it does not give</h2>
-<p>The brochure has no prices, no MahaRERA registration number, no possession date and no map coordinates. These are the details that matter most before you pay a token, so ask for each in writing: the <a href="/blog/the-forestia/the-forestia-price-and-cost-sheet/">cost sheet</a>, the <a href="/blog/the-forestia/the-forestia-rera-details/">registration number</a> and the declared date. A brochure is marketing material; the registration and the agreement are the documents that bind the promoter.</p>
+<p>The brochure states no possession date and no map coordinates. The total value of each home and the MahaRERA registration number (PM1260002602656) come from the developer's cost sheet. These details matter most before you pay a token, so confirm each in writing: the <a href="/blog/the-forestia/the-forestia-price-and-cost-sheet/">cost sheet</a>, the <a href="/blog/the-forestia/the-forestia-rera-details/">registration number</a> and the declared date. A brochure is marketing material; the registration and the agreement are the documents that bind the promoter.</p>
 <h2 id="check">Details to confirm with the sales team</h2>
 <ul>
 <li>The unit plan page headed "3BHK" in the brochure is actually a 2 BHK plan; ask which plan the heading was meant for.</li>

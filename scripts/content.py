@@ -3,7 +3,7 @@
 
 Facts come only from the project's coffee-table brochure ("Coffeetable Dec - The Forestia") shared by the sales team:
 project summary, amenity lists, unit plans (room sizes and areas), retail layout, location chart and the developer pages.
-The brochure has NO prices, RERA number, possession date or map coordinates. Those are TODOs (see README); nothing is invented."""
+Prices (total package per home) and the RERA number come from the developer's cost sheet; the brochure has no possession date or map coordinates (TODOs, see README); nothing is invented."""
 from urllib.parse import quote_plus
 import datetime as _dt, glob as _glob, hashlib as _hl, os as _os
 
@@ -17,16 +17,33 @@ def _ver():
     return h.hexdigest()[:8]
 
 
-DOMAIN = "https://theforestiachikhli.com"
+DOMAIN = "https://theforestia.com"
 NAME = "The Forestia Chikhali"
 BRAND = "The Forestia Chikhali"
 SHORT = "The Forestia Chikhali"
-DEV = "Splendid Prestige Pro, Wamanbhau Developers and SK Gaikwad Construction"
-DEV_SHORT = "Wamanbhau Developers and partners"
+DEV = "Splendid Prestige Pro LLP"
+DEV_SHORT = "Splendid Prestige Pro LLP"
 DEV_URL = ""
 VER = _ver()
 TODAY = _dt.date.today().isoformat()
-PHONE = "9705091055"
+PHONE = "7719069911"
+RM_NAME = "Sagar Hunde"
+RM_PHONE_DISPLAY = "77190 69911"
+RERA_NO = "PM1260002602656"
+# Cost sheet: (home type as labelled on the sheet, total carpet area sq ft, total package in rupees). Shown on the site: these three columns only.
+COST = [("2 BHK", 741, 6420384), ("2 BHK", 744, 6446256), ("3 BHK", 779, 6748096), ("3 BHK", 904, 7826096)]
+
+
+def inr(n):
+    """Indian digit grouping: 6420384 -> 64,20,384"""
+    s = str(int(n)); head, tail = s[:-3], s[-3:]
+    parts = []
+    while len(head) > 2:
+        parts.insert(0, head[-2:]); head = head[:-2]
+    if head:
+        parts.insert(0, head)
+    return "\u20b9" + ",".join(parts + [tail])
+
 ADDRESS = "S. No. 741, near Santpeeth School, off Dehu-Alandi Road, Patil Nagar, Chikhali, Pune 411062"
 MAPQ = "The Forestia Chikhali Pune"            # TODO: replace with the verified map pin when confirmed
 MAPLINK = "https://www.google.com/maps/search/?api=1&query=" + quote_plus("The Forestia Chikhali Pune")
@@ -102,16 +119,16 @@ FAQ = [
      "The Forestia is on Dehu-Alandi Road in Chikhali, Pune. The site address printed in the brochure is " + ADDRESS + ".",
      "/blog/locality/living-in-chikhali-pune/", "Read about living in Chikhali."),
     ("Who is building The Forestia?",
-     "The brochure presents it as a project by Splendid Prestige Pro, Wamanbhau Developers and SK Gaikwad Construction, with Housing Mantra named as strategic partner.",
+     "The Forestia is a project by Splendid Prestige Pro LLP, with Housing Mantra named as strategic partner in the brochure.",
      "/blog/the-forestia/the-forestia-rera-details/", "See the developer and RERA page."),
     ("What home types does The Forestia offer?",
      "The Forestia offers 2 BHK and 3 BHK homes, plus retail shops. The total carpet area is 741 to 779 sq ft for the 2 BHK and 903 to 904 sq ft for the 3 BHK, which includes the sit-out and dry balcony. The flat carpet area as per RERA is 649 to 687 sq ft for the 2 BHK and 814 sq ft for the 3 BHK.",
      "/blog/the-forestia/the-forestia-floor-plans/", "See the home types and areas."),
     ("What is the price of a flat at The Forestia?",
-     "The brochure shared with us does not list prices. Ask the sales team for the current cost sheet in writing, and compare it on carpet area and the total payable.",
+     "On the developer's cost sheet the total package is " + inr(6420384) + " for the 741 sq ft 2 BHK, " + inr(6446256) + " for the 744 sq ft 2 BHK, " + inr(6748096) + " for the 779 sq ft 3 BHK and " + inr(7826096) + " for the 904 sq ft 3 BHK. Rates are subject to change without notice, so ask for the current cost sheet in writing.",
      "/blog/the-forestia/the-forestia-price-and-cost-sheet/", "How to read the cost sheet."),
     ("What is the RERA number of The Forestia?",
-     "The brochure does not print a MahaRERA registration number for this project. Ask for it in writing and verify it on the MahaRERA website before paying any token.",
+     "The MahaRERA registration number is PM1260002602656. Verify it on the MahaRERA website before paying any token.",
      "/blog/the-forestia/the-forestia-rera-details/", "How to verify RERA."),
     ("How big is the project?",
      "The Forestia is described as a 2-acre development with 3 towers of 21 floors, 5 wings, 30+ amenities and retail shops. The retail layout shows 18 shops.",

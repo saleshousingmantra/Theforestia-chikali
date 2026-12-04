@@ -151,7 +151,7 @@ def org():
          "logo": DOMAIN + "/images/icon-512.png", "image": OG,
          "address": {"@type": "PostalAddress", "streetAddress": ADDRESS, "addressLocality": "Chikhali, Pune", "addressRegion": "Maharashtra", "postalCode": "411062", "addressCountry": "IN"},
          "areaServed": {"@type": "City", "name": "Pune"},
-         "contactPoint": [{"@type": "ContactPoint", "telephone": "+91" + PHONE, "url": DOMAIN + "/#contact", "contactType": "sales", "areaServed": "IN", "availableLanguage": ["English", "Hindi", "Marathi"]}]}
+         "contactPoint": [{"@type": "ContactPoint", "name": RM_NAME, "telephone": "+91" + PHONE, "url": DOMAIN + "/#contact", "contactType": "sales", "areaServed": "IN", "availableLanguage": ["English", "Hindi", "Marathi"]}]}
     if GEO:
         o["geo"] = {"@type": "GeoCoordinates", "latitude": GEO[0], "longitude": GEO[1]}
     return o
@@ -187,7 +187,7 @@ def interest_select(sid):
 def form(p, form_id, button, title=None, consent='By submitting you agree to be contacted. See our <a href="/privacy-policy/">Privacy Policy</a>.'):
     t = f'<p class="ct" id="{p}FormTitle">{title}</p>' if title else ""
     meta = (f'<div class="form-meta"><span>{ic("building")}<span><small>Project</small><b data-config-text="PROJECT_NAME">{SHORT}</b></span></span>'
-            f'<span>{ic("user")}<span><small>Relationship Manager</small><b data-config-text="DEFAULT_MANAGER_NAME">Sales team</b></span></span></div>')
+            f'<span>{ic("user")}<span><small>Relationship Manager</small><b data-config-text="DEFAULT_MANAGER_NAME">Sagar Hunde</b></span></span></div>')
     fields = ""
     for nm, lab, extra in (("name", "Full name", 'type="text" autocomplete="name" required minlength="3" placeholder="Your full name"'),
                            ("phone", "Mobile number", 'type="tel" inputmode="numeric" autocomplete="tel" required maxlength="10" placeholder="10-digit mobile"'),
@@ -219,7 +219,7 @@ def footer(blog=False):
 <span class="footer-rule" aria-hidden="true"></span>
 <nav class="footer-links" aria-label="Footer">{links}</nav>
 {cta}
-<a class="footer-rera txt" href="https://maharera.maharashtra.gov.in/" target="_blank" rel="noopener"><span><small>{ic("shield")}MahaRERA Reg. No.</small><strong>To be published once confirmed</strong><small class="rera-site">maharera.maharashtra.gov.in</small></span></a>
+<a class="footer-rera txt" href="https://maharera.maharashtra.gov.in/" target="_blank" rel="noopener"><span><small>{ic("shield")}MahaRERA Reg. No.</small><strong>{RERA_NO}</strong><small class="rera-site">maharera.maharashtra.gov.in</small></span></a>
 <p class="disclaimer"><strong>Disclaimer:</strong> {disc}</p>
 <p class="copy">&copy; <span id="year">2026</span> {NAME}. All rights reserved.</p>
 </div></footer>"""
@@ -327,6 +327,13 @@ def unit_table(keys=None):
             f"<tbody>{trs}</tbody></table><p class=\"note\">Areas as printed on the developer's unit plans. The sale area is the total carpet area multiplied by 1.4, which is our arithmetic on the printed 40% loading.</p>")
 
 
+def cost_table():
+    """Cost sheet as supplied by the developer: home type, total carpet area and total value only."""
+    trs = "".join(f"<tr><td>{k}</td><td>{a:,} sq ft</td><td>{inr(v)}</td></tr>" for k, a, v in COST)
+    return ('<table class="tbl cost-tbl"><thead><tr><th>Home</th><th>Total carpet area</th><th>Total value</th></tr></thead>'
+            f"<tbody>{trs}</tbody></table><p class=\"note\">Total values are from the developer's cost sheet and are subject to change without notice. Ask the sales team for the current cost sheet.</p>")
+
+
 def room_table(k):
     rows = ""
     for name, ft, m in UNITS[k]["rooms"]:
@@ -340,7 +347,7 @@ def snapshot_table():
     rows = [("Project", SHORT), ("Developer", DEV), ("Address", ADDRESS), ("Site", "2 acres, 3 towers of 21 floors, 5 wings, retail shops (18 shops on the retail layout)"),
             ("Home types", "2 BHK and 3 BHK"), ("Total carpet area", "741 to 779 sq ft (2 BHK) and 903 to 904 sq ft (3 BHK), including sit-out and dry balcony"),
             ("RERA flat carpet area", "649 to 687 sq ft (2 BHK) and 814 sq ft (3 BHK)"), ("Amenities", "30+ (as described by the developer)"),
-            ("Price", "Not listed in the brochure; ask the sales team for a written cost sheet"), ("MahaRERA number", "Not printed in the brochure; verify it on MahaRERA before paying any token")]
+            ("Total value", "From " + inr(COST[0][2]) + " (2 BHK) to " + inr(COST[-1][2]) + " (3 BHK), as per the developer's cost sheet"), ("MahaRERA number", RERA_NO + " (verify it on MahaRERA before paying any token)")]
     return '<table class="tbl kv"><tbody>' + "".join(f"<tr><th>{a}</th><td>{b}</td></tr>" for a, b in rows) + "</tbody></table>"
 
 
@@ -375,7 +382,7 @@ def render_body(g_):
     b = re.sub(r"@@PLAN:(.+?)@@", lambda m: plan_fig(m.group(1)), b)
     b = re.sub(r"@@PLANCARD:(.+?)@@", lambda m: plan_card(m.group(1)), b)
     b = re.sub(r"@@IMG:(.+?)@@", lambda m: project_fig(m.group(1)), b)
-    b = (b.replace("@@UNITTABLE2@@", unit_table(["741", "744", "779"])).replace("@@UNITTABLE3@@", unit_table(["904"])).replace("@@UNITTABLE@@", unit_table())
+    b = (b.replace("@@UNITTABLE2@@", unit_table(["741", "744", "779"])).replace("@@UNITTABLE3@@", unit_table(["904"])).replace("@@UNITTABLE@@", unit_table()).replace("@@COSTTABLE@@", cost_table())
           .replace("@@AMENLIST@@", amen_list()).replace("@@DISTANCES@@", distances_table()).replace("@@SNAPSHOT@@", snapshot_table()))
     assert "@@" not in b, (g_["slug"], re.findall(r"@@[^@]*@@", b)[:3])
     return tables(b)
@@ -467,7 +474,7 @@ def home():
         <li>{ic("sparkle")}<span>30+ Lifestyle<br>Amenities</span></li>
         <li>{ic("land")}<span>2 Acres<br>3 Towers</span></li>
       </ul>
-      <div class="price-box"><small>Total carpet from</small><strong>741 sq.ft.*</strong></div>
+      <div class="price-box"><small>Total value from</small><strong>{inr(COST[0][2])}*</strong></div>
       <div class="hero-actions">
         <button class="btn btn-gold" data-open-modal>Enquire Now{ic("arrow")}</button>
         <button class="btn btn-ghost" data-open-modal data-plan="2 BHK">{ic("file")}Get Cost Sheet</button>
@@ -478,7 +485,7 @@ def home():
 </section>
 
 <div class="container"><ul class="trust-strip rv">
-  <li>{ic("building")}<span><small>By</small>Splendid Prestige Pro &amp; partners</span></li>
+  <li>{ic("building")}<span><small>By</small>Splendid Prestige Pro LLP</span></li>
   <li>{ic("pin")}<span><small>Location</small>Dehu-Alandi Road, Chikhali</span></li>
   <li class="hl-cell">{ic("calendar")}<span><small>Status</small>Enquiries Open</span></li>
 </ul></div>
@@ -497,7 +504,8 @@ def home():
   <h2 id="configTitle" class="section-title light rv">Configuration <span class="hl">&amp; Areas in Chikhali</span></h2>
   <p class="lead light rv">Two home types: 2 BHK of 741 to 779 sq.ft. and 3 BHK of 903 to 904 sq.ft. total carpet area. Ask the sales team for the current cost sheet.</p>
   <div class="price-list">{cards}</div>
-  <p class="note light rv">*Total carpet area includes the sit-out and dry balcony; the flat carpet area as per RERA is shown separately. Areas are as printed on the developer's unit plans. The brochure lists no prices, so please ask for a written cost sheet. <a href="/blog/the-forestia/the-forestia-price-and-cost-sheet/">How to read the cost sheet</a> &middot; <a href="/blog/the-forestia/2-bhk-flats-in-chikhali-pune/">2 BHK</a> &middot; <a href="/blog/the-forestia/3-bhk-flats-in-chikhali-pune/">3 BHK</a></p>
+  <div class="cost-wrap rv">{cost_table()}</div>
+  <p class="note light rv">*Total carpet area includes the sit-out and dry balcony; the flat carpet area as per RERA is shown separately. Areas are as printed on the developer's unit plans. Total values are from the developer's cost sheet and are subject to change without notice. <a href="/blog/the-forestia/the-forestia-price-and-cost-sheet/">How to read the cost sheet</a> &middot; <a href="/blog/the-forestia/2-bhk-flats-in-chikhali-pune/">2 BHK</a> &middot; <a href="/blog/the-forestia/3-bhk-flats-in-chikhali-pune/">3 BHK</a></p>
 </div></section>
 
 <section class="section alt" id="overview" aria-labelledby="overviewTitle"><div class="container">
@@ -505,7 +513,7 @@ def home():
   <div class="overview single rv"><div class="ov-text">
     <p>{NAME} is a residential project by <strong>{DEV}</strong> on <strong>Dehu-Alandi Road in Chikhali, Pune</strong>. The brochure describes a 2-acre development with 3 towers of 21 floors, 5 wings, 2 BHK and 3 BHK homes, retail shops and 30+ amenities, under the line "Live Exotic. Live Forestia."</p>
     <p>The towers are set among forest-style landscaping, with a swimming pool, a clubhouse, a jungle-themed play zone and a rooftop level with a stargazing deck, an amphitheatre and a library. The retail layout shows 18 shops along the road. Read the full <a href="/blog/the-forestia/the-forestia-overview/">project overview</a>.</p>
-    <p>The brochure does not print prices, a MahaRERA number or a possession date, so please ask the sales team for each in writing before you pay any token.</p>
+    <p>The MahaRERA registration number is <strong>{RERA_NO}</strong>. The brochure does not state a possession date, so please ask the sales team for it in writing before you pay any token.</p>
   </div></div>
   <ul class="feature-row rv">
     <li>{ic("building")}<strong>2 BHK Homes</strong><span>741 &ndash; 779 sq.ft.</span></li>
@@ -554,8 +562,8 @@ def home():
   <h2 id="devTitle" class="section-title rv">About the <span class="hl">Developer</span></h2>
   <div class="dev-card rv">
     <div class="dev-brand"><img class="dev-logo" src="/images/logo/forestia-logo.webp" width="360" height="282" alt="The Forestia Chikhali, Pune: project logo" loading="lazy"><strong>{DEV}</strong></div>
-    <p>The brochure presents {NAME} as a project by {DEV}, with Housing Mantra named as strategic partner. Please ask the sales team for the project's MahaRERA registration number in writing and verify it on the MahaRERA website before paying any token.</p>
-    <p class="dev-rera">{ic("shield")}<span><small>MahaRERA Reg. No.</small><strong>To be published once confirmed</strong></span><a href="https://maharera.maharashtra.gov.in/" target="_blank" rel="noopener">Verify{ic("arrow")}</a></p>
+    <p>{NAME} is a project by {DEV}, with Housing Mantra named as strategic partner in the brochure. Please verify the project's MahaRERA registration number on the MahaRERA website before paying any token.</p>
+    <p class="dev-rera">{ic("shield")}<span><small>MahaRERA Reg. No.</small><strong>{RERA_NO}</strong></span><a href="https://maharera.maharashtra.gov.in/" target="_blank" rel="noopener">Verify{ic("arrow")}</a></p>
   </div>
 </div></section>
 
@@ -576,6 +584,7 @@ def home():
 <section class="cta" id="contact" aria-labelledby="contactTitle"><div class="container"><div class="cta-box rv"><div class="cta-bg" aria-hidden="true"></div><div class="cta-inner">
   <h2 id="contactTitle">Book a <span class="hl">Site Visit Today</span></h2>
   <p class="cta-sub">Get the current cost sheet and brochure. Our sales team will call you back.</p>
+  <p class="cta-sub">Relationship manager: <strong>{RM_NAME}</strong> &middot; <a href="{TEL}">{RM_PHONE_DISPLAY}</a></p>
   {form("contact", "contactForm", "Enquire Now")}
   <div class="cta-quick"><a href="{TEL}" data-config-phone data-open-modal data-intent="call">{ic("phone")}Call Now</a><button type="button" data-open-modal data-intent="whatsapp">{ic("whatsapp")}WhatsApp</button></div>
 </div></div></div></section>
@@ -761,7 +770,7 @@ def static_files():
     ks = [("Home", "/"), ("Overview", "/blog/the-forestia/the-forestia-overview/"), ("Price and cost sheet", "/blog/the-forestia/the-forestia-price-and-cost-sheet/"), ("Home types and areas", "/blog/the-forestia/the-forestia-floor-plans/"),
           ("RERA details", "/blog/the-forestia/the-forestia-rera-details/"), ("Amenities", "/blog/the-forestia/the-forestia-amenities/"),
           ("All guides", "/blog/"), ("Floor plans by type and area", "/blog/floor-plans/"), ("Amenity guides", "/blog/amenity-guides/"), ("Locality guides", "/blog/locality/"), ("Chikhali flat guides", "/blog/chikhali-flat-guides/"), ("About this site", "/about/")]
-    w("llms.txt", f"# {NAME}\n\n> {NAME} by {DEV}: 2 and 3 BHK homes and retail shops on Dehu-Alandi Road, Chikhali, Pune. Areas come from the developer's brochure; it lists no prices, MahaRERA number or possession date, so verify them in writing.\n\n## Key pages\n\n" + "\n".join(f"- [{n}]({DOMAIN}{p})" for n, p in ks) + "\n")
+    w("llms.txt", f"# {NAME}\n\n> {NAME} by {DEV}: 2 and 3 BHK homes and retail shops on Dehu-Alandi Road, Chikhali, Pune. Areas come from the developer's brochure; prices are the total package from the developer's cost sheet; the brochure states no possession date, so verify it in writing. MahaRERA: {RERA_NO}.\n\n## Key pages\n\n" + "\n".join(f"- [{n}]({DOMAIN}{p})" for n, p in ks) + "\n")
     w("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\n")
     w("manifest.webmanifest", json.dumps({"name": SHORT, "short_name": NAME, "start_url": "/", "display": "standalone", "background_color": "#ffffff", "theme_color": THEME,
                                           "icons": [{"src": "/images/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/images/icon-512.png", "sizes": "512x512", "type": "image/png"}]}, indent=2))

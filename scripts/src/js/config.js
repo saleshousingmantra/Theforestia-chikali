@@ -31,12 +31,12 @@ window.SITE_CONFIG = {
      email is sent to this RM. */
   DEFAULT_DEVELOPER_NAME: "Splendid Prestige Pro, Wamanbhau Developers and SK Gaikwad Construction",
 
-  DEFAULT_MANAGER_NAME: "Sales team",
+  DEFAULT_MANAGER_NAME: "Sagar Hunde",
   DEFAULT_MANAGER_EMAIL: "",
 
   /* Default phone used for the Call buttons and WhatsApp chats on the page.
      10-digit Indian mobile; app.js adds the 91 country code. */
-  DEFAULT_PHONE: "9705091055",
+  DEFAULT_PHONE: "7719069911",
 
   /* Seconds before the enquiry popup opens by itself. 0 = never (recommended: Google penalises
      popups that cover the page on load; let people open it with the Enquire / WhatsApp buttons). */

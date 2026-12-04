@@ -163,7 +163,7 @@ g("flats-near-talawade-it-park-chikhali", "topic",
   ["Talawade IT Park is listed at about 5 km from The Forestia.",
    "The Forestia offers 2 BHK (741 to 779 sq ft) and 3 BHK (904 sq ft) homes.",
    "Test the commute at your own shift times.",
-   "The brochure has no price or possession date, so ask in writing."],
+   "Check the total value on the cost sheet; the brochure states no possession date, so ask in writing."],
   """
 <h2 id="overview">Homes near Talawade IT Park</h2>
 <p>If you work at Talawade IT Park and want to live close to your office, The Forestia at Chikhali is one option. The developer's chart puts Talawade IT Park about 5 km away. The project offers 2 and 3 BHK homes and has 30+ amenities; see the <a href="/blog/the-forestia/the-forestia-overview/">overview</a>.</p>
@@ -188,7 +188,7 @@ g("flats-near-bhosari-midc-and-moshi", "topic",
   "Flats near Bhosari MIDC and Moshi in Pune: The Forestia at Chikhali, with Bhosari MIDC at about 5 km and DMart Moshi at about 4.1 km, per the developer.",
   ["Bhosari MIDC is listed at about 5 km and DMart Moshi at about 4.1 km.",
    "The Pune-Nashik Highway is about 1.6 km from the project.",
-   "2 and 3 BHK homes are offered; prices are not in the brochure.",
+   "2 and 3 BHK homes are offered; see the cost sheet for the total value of each.",
    "Check your own commute and daily-needs trips."],
   """
 <h2 id="overview">Chikhali, between Moshi and Bhosari</h2>

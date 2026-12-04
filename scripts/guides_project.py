@@ -3,7 +3,7 @@
 import content as C
 from content import g, CTA
 
-RERA_ASK = ('Ask for the MahaRERA registration number in writing and verify it on the <a href="https://maharera.maharashtra.gov.in/" target="_blank" rel="noopener">MahaRERA website</a> before you pay any token.')
+RERA_ASK = ('The MahaRERA registration number is PM1260002602656; verify it on the <a href="https://maharera.maharashtra.gov.in/" target="_blank" rel="noopener">MahaRERA website</a> before you pay any token.')
 
 # ---------------------------------------------------------------- project pages
 g("the-forestia-overview", "project",
@@ -12,10 +12,10 @@ g("the-forestia-overview", "project",
   ["2 acres, 3 towers of 21 floors, 5 wings and retail shops, on Dehu-Alandi Road in Chikhali.",
    "2 BHK (741 to 779 sq ft total carpet) and 3 BHK (903 to 904 sq ft total carpet).",
    "30+ amenities, including a pool, two gyms and a rooftop with a stargazing deck.",
-   "The brochure has no price, RERA number or possession date, so verify them in writing."],
+   "Cost sheet totals are listed; the brochure states no possession date, so verify it in writing."],
   """
 <h2 id="at-a-glance">The Forestia at a glance</h2>
-<p>The Forestia is a residential project on Dehu-Alandi Road in Chikhali, Pune, presented under the line "Live Exotic. Live Forestia." The brochure describes it as 2 and 3 BHK exotic homes with retail shops, forest-themed landscaping and 30+ resort-style amenities, with seamless city connectivity. It is a project by Splendid Prestige Pro, Wamanbhau Developers and SK Gaikwad Construction, with Housing Mantra named as strategic partner.</p>
+<p>The Forestia is a residential project on Dehu-Alandi Road in Chikhali, Pune, presented under the line "Live Exotic. Live Forestia." The brochure describes it as 2 and 3 BHK exotic homes with retail shops, forest-themed landscaping and 30+ resort-style amenities, with seamless city connectivity. It is a project by Splendid Prestige Pro LLP, with Housing Mantra named as strategic partner.</p>
 @@SNAPSHOT@@
 <h2 id="gallery">What the project looks like</h2>
 @@IMG:tower-evening-view@@
@@ -42,14 +42,15 @@ g("the-forestia-overview", "project",
 
 g("the-forestia-price-and-cost-sheet", "project",
   "The Forestia Chikhali Price and Cost Sheet: What to Ask",
-  "The Forestia Chikhali price: the brochure lists no rates, so here is how to read the cost sheet, compare on carpet area and what to ask before you pay.",
-  ["The brochure lists areas but no prices, so ask for a written cost sheet.",
+  "The Forestia Chikhali price: total value of each 2 and 3 BHK home from the developer's cost sheet, plus how to read it and what to ask before you pay.",
+  ["The cost sheet lists the total value of each home type by carpet area.",
    "Compare on carpet area and total payable, not on a headline rate.",
    "The plans print three areas: RERA flat carpet, total carpet and sale area at 40% loading.",
    "Ask what is inside the price: taxes, parking, maintenance deposit and club charges."],
   """
 <h2 id="price-status">What we know about the price</h2>
-<p>The Forestia brochure shared with us gives home areas and amenities but no prices, so we do not publish any. The relationship manager can share the current cost sheet. Until you have it in writing, treat any figure you hear as indicative. This page explains how to read a cost sheet for a home like this, and which of the brochure's areas to divide by.</p>
+<p>The developer's cost sheet gives the total value of each home. The table shows the home type, the total carpet area and the total value. Rates are subject to change without notice, so ask the relationship manager for the current cost sheet in writing and treat any other figure as indicative. The rest of this page explains how to read a cost sheet like this one.</p>
+@@COSTTABLE@@
 <h2 id="areas">Three areas, three different rates</h2>
 @@UNITTABLE@@
 <p>Each unit plan prints a flat carpet area as per RERA, a sit-out and a dry balcony, and a total carpet area that adds them. It also prints a sale area at 40% loading, which is the total carpet area multiplied by 1.4 (our arithmetic: 744.1 × 1.4 is about 1,042). The same price divided by each area gives three different rates per sq ft. A rate quoted on the largest area (sale area) always looks lowest, so it cannot be compared with a project that quotes on carpet area.</p>
@@ -110,14 +111,14 @@ g("the-forestia-floor-plans", "project",
 
 g("the-forestia-rera-details", "project",
   "The Forestia Chikhali RERA Number and Developer Details",
-  "The Forestia Chikhali RERA and developer details: the project by Splendid Prestige Pro, Wamanbhau Developers and SK Gaikwad Construction, and how to verify it.",
-  ["The brochure does not print a MahaRERA number; ask for it in writing.",
-   "The project is by Splendid Prestige Pro, Wamanbhau Developers and SK Gaikwad Construction.",
+  "The Forestia Chikhali RERA and developer details: the project by Splendid Prestige Pro LLP, and how to verify it.",
+  ["The MahaRERA registration number is PM1260002602656; verify it on the official website.",
+   "The project is by Splendid Prestige Pro LLP.",
    "Housing Mantra is named as strategic partner (sales).",
    "Verify the registration, the declared possession date and approved plans on MahaRERA."],
   """
 <h2 id="rera-status">RERA status</h2>
-<p>The brochure for The Forestia does not print a MahaRERA registration number, and we do not make one up. A registration number is the first thing to check on any new project: it opens a page with the promoter, the land, the approved plans, the declared completion date and the project account. """ + RERA_ASK + """</p>
+<p>The MahaRERA registration number for The Forestia is <strong>PM1260002602656</strong>. A registration number is the first thing to check on any new project: it opens a page with the promoter, the land, the approved plans, the declared completion date and the project account. """ + RERA_ASK + """</p>
 <h2 id="how-to-verify">How to verify on MahaRERA</h2>
 <ol>
 <li>Open the MahaRERA website and choose to search registered projects.</li>
@@ -127,7 +128,7 @@ g("the-forestia-rera-details", "project",
 <li>Compare the carpet areas on the registration with the RERA flat carpet areas printed on the unit plans: 649.2, 651.5 and 686.6 sq ft for the 2 BHK and 813.8 sq ft for the 3 BHK.</li>
 </ol>
 <h2 id="developers">Who is behind the project</h2>
-<p>The brochure's last page names the project as "a project by" Splendid Prestige Pro, Wamanbhau Developers and SK Gaikwad Construction, and names Housing Mantra as strategic partner. A separate "Our legacy of distinction" page, which carries the Wamanbhau Developers and SK Gaikwad Construction logos, lists ongoing projects (Rudraksh Vantage, Raajwada Legacy, 121 Paradise and Sky9), a completed project (Rudraksha Homes) and upcoming developments in Handewadi, Manjari-Hadapsar and Talawade. It also lists construction and contracting work for clients such as EON IT Park, Kharadi and World Trade Center, Kharadi.</p>
+<p>The brochure's last page names the project as "a project by" Splendid Prestige Pro LLP, and names Housing Mantra as strategic partner. A separate "Our legacy of distinction" page, which carries the Wamanbhau Developers and SK Gaikwad Construction logos, lists ongoing projects (Rudraksh Vantage, Raajwada Legacy, 121 Paradise and Sky9), a completed project (Rudraksha Homes) and upcoming developments in Handewadi, Manjari-Hadapsar and Talawade. It also lists construction and contracting work for clients such as EON IT Park, Kharadi and World Trade Center, Kharadi.</p>
 <p>These are the developer's own statements. Visit a completed project if you can, and speak to residents about delivery, quality and maintenance.</p>
 <h2 id="site">The site address</h2>
 <p>The brochure gives the site address as """ + C.ADDRESS + """. Compare it with the address on the registration.</p>
@@ -179,7 +180,7 @@ g("2-bhk-flats-in-chikhali-pune", "project",
   ["Three 2 BHK plans: 741, 744 and 779 sq ft total carpet area.",
    "RERA flat carpet area is 649 to 687 sq ft, plus a sit-out and a dry balcony.",
    "Each plan has a living room of about 14'6\" in length and two bedrooms.",
-   "Prices are not in the brochure; ask for a written cost sheet."],
+   "Total values are on the cost sheet; ask for the current one in writing."],
   """
 <h2 id="overview">2 BHK homes at The Forestia</h2>
 <p>The 2 BHK at The Forestia comes in three plans. All have a living room, a dining area, a kitchen with a dry balcony, two bedrooms, two toilets and a sit-out. The brochure prints the areas for each, and they are close in size, so the difference is mostly layout.</p>
@@ -211,7 +212,7 @@ g("3-bhk-flats-in-chikhali-pune", "project",
   ["One 3 BHK plan of 903.9 sq ft total carpet area (813.8 sq ft RERA flat carpet).",
    "Three bedrooms of about 10 ft by 10 ft, three toilets and a sit-out.",
    "The sale area is printed at 1,265.4 sq ft (40% loading).",
-   "Prices are not in the brochure; ask for a written cost sheet."],
+   "Total values are on the cost sheet; ask for the current one in writing."],
   """
 <h2 id="overview">The 3 BHK at The Forestia</h2>
 <p>The 3 BHK at The Forestia has one unit plan in the brochure. It has three bedrooms, three toilets, a living room, a dining area, a kitchen with a dry balcony and a sit-out. The typical floor layouts also show a 3 BHK of 903.2 sq ft total carpet area, a near-identical size.</p>
@@ -303,7 +304,7 @@ g("2-bhk-vs-3-bhk-the-forestia", "buying",
 <li>Get the total payable for each type from the sales team and test the EMI at your own bank.</li>
 <li>Look at the plans: <a href="/blog/floor-plans/2-bhk-floor-plans-the-forestia/">2 BHK</a> and <a href="/blog/floor-plans/3-bhk-floor-plan-the-forestia/">3 BHK</a>.</li>
 </ul>
-<p>Prices are not in the brochure; ask for the <a href="/blog/the-forestia/the-forestia-price-and-cost-sheet/">cost sheet</a> in writing. See also <a href="/blog/the-forestia/2-bhk-flats-in-chikhali-pune/">2 BHK flats in Chikhali</a> and <a href="/blog/the-forestia/3-bhk-flats-in-chikhali-pune/">3 BHK flats in Chikhali</a>.</p>
+<p>See the total value of each home on the <a href="/blog/the-forestia/the-forestia-price-and-cost-sheet/">price and cost sheet</a> page and ask for the current one in writing. See also <a href="/blog/the-forestia/2-bhk-flats-in-chikhali-pune/">2 BHK flats in Chikhali</a> and <a href="/blog/the-forestia/3-bhk-flats-in-chikhali-pune/">3 BHK flats in Chikhali</a>.</p>
 """ + CTA)
 
 g("how-to-read-a-flat-cost-sheet", "buying",
