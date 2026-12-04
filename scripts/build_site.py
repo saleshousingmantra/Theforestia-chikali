@@ -459,15 +459,15 @@ def home():
     amg = "".join(f'<li>{ic(AMEN_ICONS[a])}{a}</li>' for a in AMEN_ICONS)
     faq = "".join(f'<details><summary>{E(f[0])}{chev}</summary><p>{E(f[1])}' + (f' <a href="{f[2]}">{E(f[3])}</a>' if len(f) > 2 else '') + '</p></details>' for f in FAQ)
     gl = [x for x in GUIDES if x["slug"] in ("living-in-chikhali-pune", "2-bhk-vs-3-bhk-the-forestia", "the-forestia-price-and-cost-sheet")]
-    g6 = "".join(f'<button type="button" class="g-item zoom" data-zoom="/images/project/{f}.webp" data-alt="{E(A(IMGS[f][1]), True)}" aria-label="Enlarge {E(IMGS[f][0], True)}">'
+    g6 = "".join(f'<button type="button" class="g-item zoom" data-zoom="/images/project/{f}.webp" data-alt="{E(A(IMGS[f][1]), True)}">'
                  f'{img(f"/images/project/{f}.webp", A(IMGS[f][1]), sizes="(min-width: 1024px) 33vw, (min-width: 768px) 45vw, 86vw")}<span class="g-cap"><b>{n:02d}</b>{IMGS[f][0]}</span></button>' for n, f in enumerate(HOME_GALLERY, 1))
     plans_html = "".join(f'<figure class="plan"><button type="button" class="zoom" data-zoom="/images/plans/{f}.webp" data-alt="{E(A(d), True)}" aria-label="Enlarge {E(t, True)}">'
                          f'{img(f"/images/plans/{f}.webp", A(d), sizes="(min-width: 1024px) 25vw, (min-width: 768px) 33vw, 46vw")}</button><figcaption>{t}</figcaption></figure>' for f, t, d in HOME_PLANS)
-    promo = (f'<li><button type="button" class="strip" data-open-modal aria-label="Enquire about The Forestia">'
+    promo = (f'<li><button type="button" class="strip" data-open-modal>'
              + img("/images/project/live-exotic-model.webp", "A woman in an emerald gown resting on a green velvet sofa among indoor plants, from The Forestia Live Exotic campaign", cls="strip-img", sizes="(min-width: 1100px) 1100px, 100vw")
              + f'<span class="strip-shade"></span><span class="strip-tx"><em>Now enquiring</em><b><i>Live</i> Exotic. <i>Live Forestia.</i></b>'
              f'<span class="strip-sub">2 &amp; 3 BHK homes and retail shops &middot; Total value from <strong>{inr(COST[0][2])}*</strong></span><u>Enquire Now</u></span></button></li>')
-    v3 = "".join(f'<figure class="v3-card rv"><button type="button" class="zoom" data-zoom="/images/plans/{f}.webp" data-alt="{E(A(d), True)}" aria-label="Enlarge {E(t, True)}">'
+    v3 = "".join(f'<figure class="v3-card rv"><button type="button" class="zoom" data-zoom="/images/plans/{f}.webp" data-alt="{E(A(d), True)}" aria-label="Tap to enlarge: {E(t, True)}">'
                  f'{img(f"/images/plans/{f}.webp", A(d), sizes="(min-width: 900px) 46vw, 92vw")}<span class="zoom-hint">{ic("zoom")}Tap to enlarge</span></button>'
                  f'<figcaption><strong>{t}</strong><button type="button" class="btn btn-gold btn-sm" data-open-modal data-plan="{k}">Enquire for {k}</button></figcaption></figure>'
                  for f, t, d, k in [("isometric-view-2bhk", "2 BHK 3D view", "3D isometric view of the 2 BHK home", "2 BHK"), ("isometric-view-3bhk", "3 BHK 3D view", "3D isometric view of the 3 BHK home", "3 BHK")])

@@ -2,6 +2,7 @@
 """Rewrites root-absolute links ("/css/..", "/about/") in every built page to relative paths
 (../ per folder level), so the site works at a domain root AND under a sub-path such as
 https://<org>.github.io/<repo>/. build_all.sh runs it after build_site.py.
+404.html keeps root-absolute links because servers show it at any depth.
 Canonical, hreflang, og: and JSON-LD URLs stay absolute on the real domain."""
 import re, os, glob
 
@@ -9,8 +10,8 @@ R = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".
 n = 0
 for f in glob.glob(R + "/**/*.html", recursive=True):
     rel = os.path.relpath(f, R)
-    if rel.startswith("scripts"):
-        continue
+    if rel.startswith("scripts") or rel == "404.html":
+        continue  # the 404 page is served at any URL depth, so it keeps root-absolute links
     pre = "../" * rel.count("/")
     h = open(f, encoding="utf8").read()
 
