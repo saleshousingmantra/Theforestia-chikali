@@ -165,11 +165,11 @@ def crumbs(items):
 # ------------------------------------------------------------------ shared blocks
 def header(blog=False):
     if blog:
-        items = [("Home", "/"), ("Guides", "/blog/"), ("Homes", "/#configurations"), ("Amenities", "/#amenities"), ("Location", "/#location"), ("Contact", "/#contact")]
+        items = [("Home", "/"), ("Blog", "/blog/"), ("Homes", "/#configurations"), ("Amenities", "/#amenities"), ("Location", "/#location"), ("Insights", "/#insights"), ("Contact", "/#contact")]
     else:
-        items = [("Homes", "#configurations"), ("Overview", "#overview"), ("Plans", "#plans"), ("Amenities", "#amenities"), ("Gallery", "#gallery"), ("Location", "#location"), ("Guides", "/blog/"), ("Contact", "#contact")]
+        items = [("Homes", "#configurations"), ("Overview", "#overview"), ("Plans", "#plans"), ("Amenities", "#amenities"), ("Gallery", "#gallery"), ("Location", "#location"), ("Insights", "#insights"), ("Blog", "/blog/"), ("Contact", "#contact")]
     cur = ' aria-current="page"'
-    lis = "".join(f'<li><a href="{h}"{cur if (blog and n == "Guides") else ""}>{n}</a></li>' for n, h in items)
+    lis = "".join(f'<li><a href="{h}"{cur if (blog and n == "Blog") else ""}>{n}</a></li>' for n, h in items)
     return f"""{SPRITE if blog else ""}<a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header nav" id="top">
   <div class="container header-inner">
@@ -480,6 +480,18 @@ def home():
     glc = "".join(f'<li class="gl-card"><a href="{guide_path(x)}"><span class="gl-im">{blog_img(x, "(min-width: 1024px) 360px, 90vw")}</span>'
                   f'<span class="gl-tx"><strong>{E(x["title"])}</strong><span>{E(x["desc"])}</span><span class="gl-foot"><small>{read_min(x)} min read</small><b>Read guide {ic("arrow")}</b></span></span></a></li>' for x in gl)
     gs = {x["slug"]: x for x in GUIDES}
+    _d = {n: v for _c, rows in DISTANCES for n, v in rows}
+    _u1, _u4 = UNITS["741"], UNITS["904"]
+    _ig = lambda sl: guide_path(gs[sl]) if sl in gs else "/blog/"
+    _cards = [
+        ("Price range", f"{inr(COST[0][2])} to {inr(COST[3][2])}", f"Total value on the developer's cost sheet, from the {COST[0][1]} sq ft 2 BHK to the {COST[3][1]} sq ft 3 BHK. Ask what is added on top.", "the-forestia-price-and-cost-sheet", "Read the cost sheet guide"),
+        ("Carpet area", f"{_u1['total'][1]:.0f} vs {_u1['flat'][1]:.0f} sq ft", f"The 741 sq ft plan counts a sit-out and a dry balcony; its RERA flat carpet is {_u1['flat'][1]:.0f} sq ft. Compare homes on the same area.", "carpet-area-vs-flat-carpet-the-forestia", "Carpet vs flat carpet"),
+        ("Work within reach", f"{_d['Bhosari MIDC']} km", f"Bhosari MIDC and Talawade IT Park are each about {_d['Bhosari MIDC']} km away on the developer's chart; Alandi Markal and Pimpri MIDC about {_d['Pimpri MIDC']} km.", "jobs-and-industrial-areas-near-chikhali", "Jobs and industrial areas"),
+        ("Schools and colleges", f"{_d['Sterling School']} km", f"Sterling School is about {_d['Sterling School']} km, COEP {_d['COEP']} km and Sri Sri Ravishankar Vidya Mandir {_d['Sri Sri Ravishankar Vidya Mandir']} km, per the chart.", "schools-colleges-and-hospitals-near-chikhali", "Schools, colleges and hospitals"),
+        ("Roads and transit", f"{_d['Pune-Nashik Highway']} km", f"The Pune-Nashik Highway is about {_d['Pune-Nashik Highway']} km and the bus stand {_d['Bus stand']} km; Pimpri metro {_d['Metro station, Pimpri']} km and the airport {_d['Airport']} km.", "getting-around-chikhali", "Getting around Chikhali"),
+        ("Still to confirm", "Possession date", f"The brochure gives no possession date. Verify MahaRERA {RERA_NO} on the MahaRERA website and ask for the date in writing.", "the-forestia-possession-date", "Possession date guide"),
+    ]
+    insights = "".join(f'<li class="ins-card rv"><small>{t}</small><strong>{v}</strong><p>{E(d)}</p><a href="{_ig(sl)}">{lbl}{ic("arrow")}</a></li>' for t, v, d, sl, lbl in _cards)
     quick = "".join(f'<a href="{guide_path(gs[s])}">{n}</a>' for n, s in [("Overview", "the-forestia-overview"), ("Price and cost sheet", "the-forestia-price-and-cost-sheet"), ("Floor plans", "the-forestia-floor-plans"),
                                                                        ("RERA details", "the-forestia-rera-details"), ("2 BHK", "2-bhk-flats-in-chikhali-pune"), ("3 BHK", "3-bhk-flats-in-chikhali-pune"),
                                                                        ("Amenities", "the-forestia-amenities"), ("Retail shops", "the-forestia-retail-shops"), ("Near Talawade IT Park", "flats-near-talawade-it-park-chikhali")] if s in gs)
@@ -605,6 +617,13 @@ def home():
     <p>{NAME} is a project by {DEV}, with Housing Mantra named as strategic partner in the brochure. Please verify the project's MahaRERA registration number on the MahaRERA website before paying any token.</p>
     <p class="dev-rera">{ic("shield")}<span><small>MahaRERA Reg. No.</small><strong>{RERA_NO}</strong></span><a href="https://maharera.maharashtra.gov.in/" target="_blank" rel="noopener">Verify{ic("arrow")}</a></p>
   </div>
+</div></section>
+
+<section class="section tight" id="insights" aria-labelledby="insTitle"><div class="container">
+  <p class="gl-eyebrow rv">At a glance</p>
+  <h2 id="insTitle" class="section-title rv">Project <span class="hl">Insights</span></h2>
+  <p class="gl-sub rv">The numbers that matter most, taken from the developer's cost sheet and location chart. Distances are approximate.</p>
+  <ul class="ins-grid">{insights}</ul>
 </div></section>
 
 <section class="section guides" id="guides" aria-labelledby="guidesTitle"><div class="container">
