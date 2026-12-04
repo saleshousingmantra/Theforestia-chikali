@@ -170,3 +170,5 @@ import guides_plans  # noqa: E402,F401
 import guides_amen  # noqa: E402,F401
 import guides_locality  # noqa: E402,F401
 import guides_tools  # noqa: E402,F401
+import guides_more_a  # noqa: E402,F401
+import guides_more_b  # noqa: E402,F401

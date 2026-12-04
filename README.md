@@ -26,3 +26,6 @@ Facts come from the developer's brochure ("Coffeetable Dec - The Forestia", not 
 
 ## Relative paths (works at a domain root and under a GitHub Pages sub-path)
 `scripts/build_all.sh` ends with `scripts/relativize.py`, which turns root-absolute links in every built page into relative ones (`../css/style.css`). Canonical, hreflang, og: and JSON-LD URLs stay absolute on https://theforestia.com. Always rebuild with `build_all.sh`, not `build_site.py` alone, or the pages go back to root-absolute links.
+
+## Scheduled guides
+`scripts/blog_schedule.json` lists 20 guides by release date (UTC): 4 per day, 5–9 Dec 2026. The build is date-driven: `bash scripts/build_all.sh` publishes every guide whose date is today or earlier and holds back the rest (no page, hub card, sitemap entry or image until due). Guides are in `scripts/guides_more_a.py` and `guides_more_b.py`; their 500+ word sections are in `guides_more_x.py`. Dry run: `BLOG_DATE=2026-12-09 bash scripts/build_all.sh`, then rebuild without it.

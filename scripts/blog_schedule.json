@@ -1,0 +1,35 @@
+{
+ "note": "Guides listed under a date go live on that date (UTC). Guides not listed are live from the start. Run the normal build daily (bash scripts/build_all.sh), then commit and push.",
+ "release": {
+  "2026-12-05": [
+   "chikhali-to-pimpri-chinchwad-distances",
+   "chikhali-airport-expressway-and-highway-connectivity",
+   "hospitals-near-chikhali-by-distance",
+   "colleges-near-chikhali-by-distance"
+  ],
+  "2026-12-06": [
+   "malls-cinemas-and-shopping-near-chikhali",
+   "dehu-alandi-road-and-patil-nagar-chikhali",
+   "living-near-the-industrial-belt-in-chikhali",
+   "how-to-check-maharera-registration-step-by-step"
+  ],
+  "2026-12-07": [
+   "carpet-built-up-and-sale-area-explained",
+   "questions-to-ask-your-relationship-manager",
+   "documents-to-check-before-booking-a-flat",
+   "first-time-home-buyer-guide-pune"
+  ],
+  "2026-12-08": [
+   "how-to-compare-two-new-launch-projects",
+   "sit-out-and-dry-balcony-explained-the-forestia",
+   "furnishing-a-741-sq-ft-2-bhk-the-forestia",
+   "furnishing-the-904-sq-ft-3-bhk-the-forestia"
+  ],
+  "2026-12-09": [
+   "which-forestia-home-suits-your-family",
+   "ev-charging-parking-and-power-backup-questions",
+   "co-working-space-and-guest-room-the-forestia",
+   "gazebo-aroma-garden-and-water-body-the-forestia"
+  ]
+ }
+}

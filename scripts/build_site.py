@@ -10,6 +10,7 @@ blog_schedule.apply(content)
 from content import *
 import legal
 from guides_extra import EXTRA
+import guides_more_x  # noqa: E402,F401  (adds sections to the scheduled guides)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 E = html.escape
