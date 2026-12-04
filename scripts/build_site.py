@@ -467,6 +467,11 @@ def home():
                  f'{img(f"/images/project/{f}.webp", A(IMGS[f][1]), sizes="(min-width: 1024px) 33vw, (min-width: 768px) 45vw, 86vw")}<span class="g-cap"><b>{n:02d}</b>{IMGS[f][0]}</span></button>' for n, f in enumerate(HOME_GALLERY, 1))
     plans_html = "".join(f'<figure class="plan"><button type="button" class="zoom" data-zoom="/images/plans/{f}.webp" data-alt="{E(A(d), True)}" aria-label="Enlarge {E(t, True)}">'
                          f'{img(f"/images/plans/{f}.webp", A(d), sizes="(min-width: 1024px) 25vw, (min-width: 768px) 33vw, 46vw")}</button><figcaption>{t}</figcaption></figure>' for f, t, d in HOME_PLANS)
+    ad_img = lambda pos: img("/images/project/live-exotic-model.webp", "A woman in an emerald gown resting on a green velvet sofa among indoor plants, from The Forestia Live Exotic campaign", cls="pm-img " + pos, sizes="(min-width: 768px) 320px, 74vw")
+    promo = (
+        f'<li><button type="button" class="pm pm-1" data-open-modal aria-label="Enquire about The Forestia">{ad_img("p1")}<span class="pm-shade"></span><span class="pm-tx"><em>Now enquiring</em><b class="pm-big"><i>Live</i>Exotic.<i>Live Forestia.</i></b><span>2 &amp; 3 BHK exotic homes<br>Retail shops</span><u>Enquire Now</u></span></button></li>'
+        f'<li><button type="button" class="pm pm-2" data-open-modal data-plan="2 BHK" aria-label="Get the 2 BHK cost sheet">{ad_img("p2")}<span class="pm-shade"></span><span class="pm-tx"><em>2 BHK</em><b class="pm-big"><i>Total value from</i>{inr(COST[0][2])}*</b><span>741 to 779 sq ft total carpet<br>Dehu-Alandi Road, Chikhali</span><u>Get Cost Sheet</u></span></button></li>'
+        f'<li><button type="button" class="pm pm-3" data-open-modal data-plan="3 BHK" aria-label="Get the 3 BHK cost sheet">{ad_img("p3")}<span class="pm-shade"></span><span class="pm-tx"><em>3 BHK</em><b class="pm-big"><i>904 sq ft total carpet</i>{inr(COST[-1][2])}*</b><span>Total value as per the cost sheet<br>By {DEV}</span><u>Get Cost Sheet</u></span></button></li>')
     v3 = "".join(f'<figure class="v3-card rv"><button type="button" class="zoom" data-zoom="/images/plans/{f}.webp" data-alt="{E(A(d), True)}" aria-label="Enlarge {E(t, True)}">'
                  f'{img(f"/images/plans/{f}.webp", A(d), sizes="(min-width: 900px) 46vw, 92vw")}<span class="zoom-hint">{ic("zoom")}Tap to enlarge</span></button>'
                  f'<figcaption><strong>{t}</strong><button type="button" class="btn btn-gold btn-sm" data-open-modal data-plan="{k}">Enquire for {k}</button></figcaption></figure>'
@@ -505,29 +510,16 @@ def home():
   </div>
 </section>
 
-<section class="ad-band" aria-labelledby="adTitle">
-  <div class="container"><div class="ad-card rv">
-    {img("/images/project/live-exotic-model.webp", "A woman in an emerald gown resting on a green velvet sofa among indoor plants, from The Forestia Live Exotic campaign", cls="ad-img", sizes="(min-width: 1100px) 1100px, 100vw")}
-    <div class="ad-shade" aria-hidden="true"></div>
-    <div class="ad-copy">
-      <p class="ad-kicker">Now enquiring</p>
-      <h2 id="adTitle"><span class="ad-live">Live</span> <span class="ad-exotic">Exotic.</span> <span class="ad-live2">Live Forestia.</span></h2>
-      <p class="ad-sub">2 &amp; 3 BHK exotic homes and retail shops on Dehu-Alandi Road, Chikhali, Pune.</p>
-      <p class="ad-price">Total value from <strong>{inr(COST[0][2])}*</strong></p>
-      <div class="ad-actions">
-        <button class="btn btn-gold" data-open-modal>Enquire Now{ic("arrow")}</button>
-        <button class="btn btn-ghost" data-open-modal data-plan="3 BHK">{ic("file")}Get Cost Sheet</button>
-      </div>
-    </div>
-    <p class="ad-note">Campaign image supplied by the developer; for illustration only.</p>
-  </div></div>
-</section>
-
 <div class="container"><ul class="trust-strip rv">
   <li>{ic("building")}<span><small>By</small>Splendid Prestige Pro LLP</span></li>
   <li>{ic("pin")}<span><small>Location</small>Dehu-Alandi Road, Chikhali</span></li>
   <li class="hl-cell">{ic("calendar")}<span><small>Status</small>Enquiries Open</span></li>
 </ul></div>
+
+<section class="section tight promo" id="offers-ads" aria-label="The Forestia advertisements"><div class="container">
+  <ul class="promo-row rv" aria-label="{NAME} advertisements">{promo}</ul>
+  <p class="note promo-note">Campaign images supplied by the developer, for illustration only. Total values are from the developer's cost sheet and are subject to change without notice.</p>
+</div></section>
 
 <section class="section tight" id="highlights" aria-labelledby="hlTitle"><div class="container">
   <h2 id="hlTitle" class="title-line rv"><span>Key <span class="hl">Highlights</span></span></h2>
