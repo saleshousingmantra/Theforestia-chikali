@@ -41,6 +41,23 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
+  /* Guides row: arrow buttons scroll the row by one screenful of cards */
+  var glNav = document.querySelector('[data-gl-nav]'), glRow = document.querySelector('.guide-links');
+  if (glNav && glRow) {
+    var glBtns = glNav.querySelectorAll('[data-gl]');
+    var glState = function () {
+      glBtns[0].disabled = glRow.scrollLeft < 4;
+      glBtns[1].disabled = glRow.scrollLeft + glRow.clientWidth >= glRow.scrollWidth - 4;
+    };
+    glNav.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-gl]'); if (!b) return;
+      glRow.scrollBy({ left: parseInt(b.getAttribute('data-gl'), 10) * glRow.clientWidth * 0.9, behavior: reduceMotion ? 'auto' : 'smooth' });
+    });
+    glRow.addEventListener('scroll', glState, { passive: true });
+    window.addEventListener('resize', glState);
+    glState();
+  }
+
   /* Reveal on scroll */
   var rv = document.querySelectorAll('.rv');
   if ('IntersectionObserver' in window && !reduceMotion) {

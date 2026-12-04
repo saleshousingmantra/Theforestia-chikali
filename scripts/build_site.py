@@ -630,7 +630,8 @@ def home():
   <p class="gl-eyebrow rv">Free Buyer Guides</p>
   <h2 id="guidesTitle" class="section-title rv">Chikhali <span class="hl">Buyer Guides</span></h2>
   <p class="gl-sub rv">Plain, practical reads on the home types, the cost sheet and the locality, so you can decide with confidence.</p>
-  <ul class="guide-links">{glc}</ul>
+  <div class="gl-nav" data-gl-nav><small>Swipe or use the arrows &middot; {len(gl)} guides</small><button type="button" data-gl="-1" aria-label="Previous guides">&lsaquo;</button><button type="button" data-gl="1" aria-label="Next guides">&rsaquo;</button></div>
+  <ul class="guide-links" tabindex="0" aria-label="Buyer guides, scroll sideways">{glc}</ul>
   <p class="gl-quick rv">{quick}</p>
   <p class="guide-more rv"><a class="btn btn-gold" href="/blog/">Explore all guides {ic("arrow")}</a></p>
 </div></section>
