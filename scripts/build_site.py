@@ -484,7 +484,7 @@ def home():
 <div class="progress" id="progress" aria-hidden="true"></div>
 <main id="main">
 <section class="hero" aria-labelledby="heroTitle">
-  <div class="hero-bg hero-pattern" aria-hidden="true"></div>
+  <div class="hero-bg hero-pattern" aria-hidden="true">{img("/images/project/forest-mist.webp", "Misty forest landscape around The Forestia, Chikhali, Pune", cls="hero-forest", sizes="100vw", eager=True)}<span class="hero-forest-shade"></span></div>
   <div class="container hero-grid">
     <div class="hero-copy">
       <p class="badge-pill"><span class="pulse" aria-hidden="true"></span>2 &amp; 3 BHK &middot; Chikhali, Pune</p>
