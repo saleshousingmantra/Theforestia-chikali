@@ -406,6 +406,23 @@ def gcard(g_, tag="h3"):
             f'<div class="tx"><small>{CAT_LABEL[g_["cat"]]}</small><{tag}>{E(g_["title"])}</{tag}><p>{E(g_["desc"])}</p><div class="ft"><span>{read_min(g_)} min read</span><em>Read guide &rarr;</em></div></div></a>')
 
 
+def price_products():
+    """Product + AggregateOffer per home type, from the developer's cost sheet (total value in INR)."""
+    out = []
+    for kind in ("2 BHK", "3 BHK"):
+        rows = [r for r in COST if r[0] == kind]
+        if not rows:
+            continue
+        vals = [r[2] for r in rows]
+        out.append({"@type": "Product", "@id": DOMAIN + "/#product-" + kind.split()[0] + "-bhk", "name": f"{kind} at {SHORT}", "category": "Apartment",
+                    "description": f"{kind} home at {NAME}, {', '.join(str(r[1]) for r in rows)} sq ft total carpet area. Prices are the total value from the developer's cost sheet and are subject to change without notice.",
+                    "url": DOMAIN + "/#configurations", "image": [OG], "brand": {"@type": "Brand", "name": NAME},
+                    "offers": {"@type": "AggregateOffer", "priceCurrency": "INR", "lowPrice": str(min(vals)), "highPrice": str(max(vals)), "offerCount": len(rows),
+                               "offers": [{"@type": "Offer", "name": f"{r[0]}, {r[1]} sq ft total carpet area", "price": str(r[2]), "priceCurrency": "INR",
+                                           "url": DOMAIN + "/#configurations", "seller": {"@id": ORG_ID}} for r in rows]}})
+    return out
+
+
 def home():
     title = "The Forestia Chikhali, Pune | 2 & 3 BHK, Dehu-Alandi Road"
     desc = "The Forestia at Chikhali, Pune: 2 & 3 BHK homes of 741–904 sq ft carpet on Dehu-Alandi Road, 2 acres, 3 towers of 21 floors, 30+ amenities and shops."
@@ -432,7 +449,7 @@ def home():
         {"@type": "WebSite", "@id": DOMAIN + "/#website", "url": DOMAIN + "/", "name": NAME, "alternateName": [SHORT, "The Forestia Pune"], "inLanguage": "en-IN", "publisher": {"@id": ORG_ID}},
         {"@type": ["WebPage", "RealEstateListing"], "@id": DOMAIN + "/#webpage", "url": DOMAIN + "/", "name": title, "isPartOf": {"@id": DOMAIN + "/#website"}, "about": {"@id": proj},
          "primaryImageOfPage": {"@id": DOMAIN + "/#img-hero"}, "inLanguage": "en-IN", "datePosted": TODAY},
-        resid, *apts,
+        resid, *apts, *price_products(),
         {"@type": "ImageObject", "@id": DOMAIN + "/#img-hero", "contentUrl": OG, "url": OG, "caption": f"{SHORT}: 2 and 3 BHK homes on Dehu-Alandi Road", "width": 1200, "height": 630},
         {"@type": "ItemList", "name": f"{NAME} project pages", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": g_["title"], "url": DOMAIN + guide_path(g_)} for i, g_ in enumerate([x for x in GUIDES if x["cat"] == "project"])]},
         crumbs([("Pune Real Estate", "/"), ("Chikhali", "/"), (NAME, "/")]),
