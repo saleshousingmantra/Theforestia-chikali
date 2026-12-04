@@ -9,6 +9,7 @@ import blog_schedule
 blog_schedule.apply(content)
 from content import *
 import legal
+from guides_extra import EXTRA
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 E = html.escape
@@ -366,6 +367,10 @@ def project_fig(name):
 
 def render_body(g_):
     b = g_["body"]
+    ex = EXTRA.get(g_["slug"], "")
+    if ex:
+        i = b.rfind('<p class="soft-cta">')
+        b = b[:i] + ex + b[i:] if i >= 0 else b + ex
     b = re.sub(r"@@ROOMTABLE:(.+?)@@", lambda m: room_table(m.group(1)), b)
     b = re.sub(r"@@PLAN:(.+?)@@", lambda m: plan_fig(m.group(1)), b)
     b = re.sub(r"@@PLANCARD:(.+?)@@", lambda m: plan_card(m.group(1)), b)
