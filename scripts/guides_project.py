@@ -19,7 +19,7 @@ g("the-forestia-overview", "project",
 @@SNAPSHOT@@
 <h2 id="gallery">What the project looks like</h2>
 @@IMG:tower-evening-view@@
-<p>The brochure shows tall towers with a glazed crown set among planting, and a line of retail shops along the road frontage. The images are supplied by the developer and the final design may differ.</p>
+<p>The brochure shows tall towers with a glazed crown set among planting, and a line of retail shops along the road frontage.</p>
 @@IMG:tower-and-retail-street-view@@
 <h2 id="scale">What the numbers tell you</h2>
 <ul>
@@ -171,7 +171,7 @@ g("the-forestia-amenities", "project",
 <li>Where is each amenity relative to your wing?</li>
 <li>Who runs and maintains the facilities after handover?</li>
 </ul>
-<p class="note">Amenity lists are indicative and follow the sanctioned plans. Images are supplied by the developer and the final design may differ.</p>
+<p class="note">Amenity lists are indicative and follow the sanctioned plans.</p>
 """ + CTA)
 
 g("2-bhk-flats-in-chikhali-pune", "project",

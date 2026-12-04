@@ -209,7 +209,7 @@ def footer(blog=False):
         cta = f'''<div class="footer-cta"><a href="{TEL}" data-config-phone data-open-modal data-intent="call" class="btn btn-gold btn-sm">{ic("phone")}Call Now</a>
 <button type="button" class="btn btn-outline-light btn-sm" data-open-modal data-intent="whatsapp">{ic("whatsapp")}WhatsApp</button>
 <button type="button" class="btn btn-outline-light btn-sm" data-open-modal>{ic("file")}Brochure</button></div>'''
-    disc = ("Images are for representation only. Plans, specifications, amenities and prices are indicative and subject to change as per approvals. "
+    disc = ("Plans, specifications, amenities and prices are indicative and subject to change as per approvals. "
             "Map links, distances and travel times are approximate. This website is marketing material for the project." if not blog else
             "Information in these guides is indicative and for general guidance only. Plans, specifications, amenities and prices are subject to change as per approvals. Map links and distances are approximate.")
     return f"""<footer class="site-footer"><div class="container footer-inner">
@@ -355,7 +355,7 @@ def plan_fig(f):
     t, d = next((t, d) for k, t, d in PLAN_IMGS if k == f)
     src = f"/images/plans/{f}.webp"
     return (f'<figure class="mp plan-one"><button type="button" class="zoom" data-zoom="{src}" data-alt="{E(A(d), True)}" aria-label="Enlarge {E(t, True)}">'
-            f'{img(src, A(d), sizes="(min-width: 768px) 420px, 86vw")}</button><figcaption>{t}. Drawing supplied by the developer; tap to enlarge.</figcaption></figure>')
+            f'{img(src, A(d), sizes="(min-width: 768px) 420px, 86vw")}</button><figcaption>{t}. Tap to enlarge.</figcaption></figure>')
 
 
 def plan_card(f):
@@ -369,7 +369,7 @@ def project_fig(name):
     t, d = IMGS[name]
     src = f"/images/project/{name}.webp"
     return (f'<figure class="mp"><button type="button" class="zoom" data-zoom="{src}" data-alt="{E(A(d), True)}" aria-label="Enlarge {E(t, True)}">'
-            f'{img(src, A(d), sizes="(min-width: 1024px) 900px, 94vw")}</button><figcaption>{t}. Images are supplied by the developer. The final design may differ.</figcaption></figure>')
+            f'{img(src, A(d), sizes="(min-width: 1024px) 900px, 94vw")}</button><figcaption>{t}. Tap to enlarge.</figcaption></figure>')
 
 
 def render_body(g_):
@@ -517,7 +517,7 @@ def home():
 
 <section class="section tight promo" id="offers-ads" aria-label="The Forestia advertisements"><div class="container">
   <ul class="promo-row rv" aria-label="{NAME} advertisements">{promo}</ul>
-  <p class="note promo-note">Campaign image supplied by the developer, for illustration only. Total values are from the developer's cost sheet and are subject to change without notice.</p>
+  <p class="note promo-note">Total values are from the developer's cost sheet and are subject to change without notice.</p>
 </div></section>
 
 <section class="section tight" id="highlights" aria-labelledby="hlTitle"><div class="container">
@@ -556,14 +556,14 @@ def home():
 <section class="section" id="plans" aria-labelledby="plansTitle"><div class="container">
   <h2 id="plansTitle" class="section-title rv">Floor <span class="hl">Plans</span></h2>
   <div class="plan-grid rv">{plans_html}</div>
-  <p class="note rv">Plan drawings are supplied by the developer. Ask the sales team for the plan of the exact flat. Every plan prints the flat carpet area as per RERA, a sit-out, a dry balcony and a total carpet area. See <a href="/blog/the-forestia/the-forestia-floor-plans/">home types and areas</a> and the <a href="/blog/floor-plans/">floor plan guides</a>.</p>
+  <p class="note rv">Ask the sales team for the plan of the exact flat. Every plan prints the flat carpet area as per RERA, a sit-out, a dry balcony and a total carpet area. See <a href="/blog/the-forestia/the-forestia-floor-plans/">home types and areas</a> and the <a href="/blog/floor-plans/">floor plan guides</a>.</p>
 </div></section>
 
 <section class="section alt" id="views3d" aria-labelledby="v3Title"><div class="container">
   <h2 id="v3Title" class="section-title rv">3D Floor <span class="hl">Views</span></h2>
   <p class="lead rv">Isometric 3D views of the 2 BHK and 3 BHK homes, with the living room, balcony, kitchen, bedrooms and toilets laid out as in the developer's brochure.</p>
   <div class="v3-grid">{v3}</div>
-  <p class="note rv">3D views are supplied by the developer to show the layout; furniture is indicative and the unit plans are the authority for sizes. Read <a href="/blog/the-forestia/the-forestia-floor-plans/">home types and areas</a>.</p>
+  <p class="note rv">Read <a href="/blog/the-forestia/the-forestia-floor-plans/">home types and areas</a>.</p>
 </div></section>
 
 <section class="section alt" id="amenities" aria-labelledby="amenTitle"><div class="container">
@@ -577,7 +577,7 @@ def home():
   <p class="lead light rv">Walk through the towers, the pool, the clubhouse, the rooftop and the play zones as the developer shows them.</p>
   <div class="gallery-scroll gx rv">{g6}</div>
   <p class="g-hint light" aria-hidden="true">Swipe to see more &rarr;</p>
-  <p class="note light rv">Images are supplied by the developer. The final design may differ. Tap any image to enlarge.</p>
+  <p class="note light rv">Tap any image to enlarge.</p>
 </div></section>
 
 <section class="section alt" id="location" aria-labelledby="locTitle"><div class="container">

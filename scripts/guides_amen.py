@@ -6,7 +6,7 @@ from content import g, CTA
 ASK = ('<h2 id="questions">What to ask the sales team</h2><ul><li>Is this ready at possession, or in a later phase?</li><li>Is it included in maintenance, or chargeable?</li>'
        '<li>How far is it from the wing you are considering?</li><li>Who operates and staffs it after handover, and what are the hours?</li></ul>')
 LINKS = '<p>See the full <a href="/blog/the-forestia/the-forestia-amenities/">amenity list</a> and the <a href="/blog/the-forestia/the-forestia-overview/">project overview</a>.</p>'
-NOTE = '<p class="note">The brochure lists amenities but not their sizes or timings. Images are supplied by the developer and the final design may differ.</p>'
+NOTE = '<p class="note">The brochure lists amenities but not their sizes or timings.</p>'
 
 g("swimming-pool-gyms-and-clubhouse-the-forestia", "amen",
   "Swimming Pool, Gyms and Clubhouse at The Forestia, Chikhali",
