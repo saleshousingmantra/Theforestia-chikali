@@ -1,4 +1,4 @@
-/* Reusable page behaviour (menu, motion, lightbox, enquiry popup) */
+/* Reusable page behaviour (menu, motion, enquiry popup) */
 document.addEventListener('DOMContentLoaded', function () {
   var cfg = window.SITE_CONFIG || {};
   var PHONE = '91' + String(cfg.DEFAULT_PHONE || '').replace(/\D/g, '').slice(-10);
@@ -73,19 +73,6 @@ document.addEventListener('DOMContentLoaded', function () {
     counts.forEach(function (el) { co.observe(el); });
   }
 
-  /* Image lightbox */
-  var lb = document.getElementById('lightbox'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
-  document.querySelectorAll('[data-zoom]').forEach(function (el) {
-    if (!lb || !lbImg) return;
-    el.addEventListener('click', function () {
-      lbImg.src = el.getAttribute('data-zoom'); lbImg.alt = el.getAttribute('data-alt') || '';
-      lbCap.textContent = el.getAttribute('data-alt') || '';
-      lb.classList.add('open'); document.body.style.overflow = 'hidden';
-    });
-  });
-  function closeLb() { if (!lb) return; lb.classList.remove('open'); document.body.style.overflow = ''; }
-  if (lb) lb.addEventListener('click', closeLb);
-
   /* Enquiry popup */
   var overlay = document.getElementById('modalOverlay'), interest = document.getElementById('modal-interest');
   var modalForm = document.getElementById('modalForm'), pendingWa = null;
@@ -101,7 +88,7 @@ document.addEventListener('DOMContentLoaded', function () {
   var closeBtn = document.getElementById('modalClose');
   if (closeBtn) closeBtn.addEventListener('click', closeModal);
   if (overlay) overlay.addEventListener('click', function (e) { if (e.target === overlay) closeModal(); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { closeModal(); closeLb(); } });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { closeModal(); } });
   document.querySelectorAll('[data-open-modal]').forEach(function (el) {
     el.addEventListener('click', function () {
       if (el.getAttribute('data-intent') === 'call') { window.location.href = 'tel:+' + PHONE; return; }

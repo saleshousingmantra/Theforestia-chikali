@@ -13,5 +13,5 @@ $T/purgecss --css scripts/src/css/style.css --content 'blog/**/*.html' 'sitemap/
 cat /tmp/forestia-purged/style.css scripts/src/css/blog.css > /tmp/forestia-blog-all.css
 $T/esbuild /tmp/forestia-blog-all.css --minify --log-level=error --outfile=css/blog.css
 # JavaScript
-for f in config form dropdown app extras blog; do $T/esbuild scripts/src/js/$f.js --minify --log-level=error --outfile=js/$f.js; done
+for f in config form dropdown app extras blog lightbox; do $T/esbuild scripts/src/js/$f.js --minify --log-level=error --outfile=js/$f.js; done
 echo "css: $(wc -c < css/style.css) / $(wc -c < css/blog.css) bytes; js: $(cat js/*.js | wc -c) bytes"

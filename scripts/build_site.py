@@ -240,12 +240,12 @@ def modal_block():
     {form("modal", "modalForm", "Get Details")}
   </div>
 </div>
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer"><figure><img id="lbImg" alt=""><figcaption><span id="lbCap"></span><small>Tap anywhere to close</small></figcaption></figure></div>"""
+"""
 
 
 def scripts_home():
     v = f"?v={VER}"
-    return ("".join(f'<script src="/js/{f}.js{v}" defer></script>' for f in ("config", "form", "dropdown", "app", "extras")))
+    return ("".join(f'<script src="/js/{f}.js{v}" defer></script>' for f in ("config", "form", "dropdown", "app", "extras", "lightbox")))
 
 
 # ------------------------------------------------------------------ HOME
@@ -698,7 +698,7 @@ def guide_page(i, g_):
 </main>
 <button id="toTop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button><div id="toast" role="status"></div>
 {footer(True)}
-<script defer src="/js/config.js?v={VER}"></script><script defer src="/js/blog.js?v={VER}"></script>
+<script defer src="/js/config.js?v={VER}"></script><script defer src="/js/blog.js?v={VER}"></script><script defer src="/js/lightbox.js?v={VER}"></script>
 </body></html>"""
     w(path.strip("/") + "/index.html", h + page)
 
@@ -727,7 +727,7 @@ def listing(path, title, desc, h1, dek, items, filt=False, crumb_name="Guides", 
 <div class="band"><div><h2>Interested in {NAME}?</h2><p>Get the current cost sheet, brochure and floor plans.</p></div><div class="acts"><a class="btn btn-gold" href="/#contact">Get price &amp; brochure</a><a class="btn btn-outline-light" href="{TEL}" data-config-phone>Call Now</a></div></div>
 </div></main><button id="toTop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button><div id="toast" role="status"></div>
 {footer(True)}
-<script defer src="/js/config.js?v={VER}"></script><script defer src="/js/blog.js?v={VER}"></script>
+<script defer src="/js/config.js?v={VER}"></script><script defer src="/js/blog.js?v={VER}"></script><script defer src="/js/lightbox.js?v={VER}"></script>
 </body></html>"""
     w(path.strip("/") + "/index.html", h + page)
 
@@ -747,7 +747,7 @@ def sitemap_html():
 {sec}</div></div></main>
 <button id="toTop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button><div id="toast" role="status"></div>
 {footer(True)}
-<script defer src="/js/blog.js?v={VER}"></script>
+<script defer src="/js/blog.js?v={VER}"></script><script defer src="/js/lightbox.js?v={VER}"></script>
 </body></html>"""
     w("sitemap/index.html", h + page)
 
@@ -759,7 +759,7 @@ def utility_pages():
         hh = head(t, d, path, ld, robots="noindex, nofollow" if "thank" in path else "noindex, follow", blog=True)
         w(fn, hh + f"""<body class="blog"><div id="rp" aria-hidden="true"></div>{header(True)}
 <main id="main"><section class="bhero"><div class="container"><h1>{h1}</h1><p class="dek">{dek}</p><p><a class="btn btn-gold" href="/">Back to the home page</a> <a class="btn btn-outline-light" href="/blog/">Browse guides</a></p></div></section></main>
-{footer(True)}<script defer src="/js/blog.js?v={VER}"></script></body></html>""")
+{footer(True)}<script defer src="/js/blog.js?v={VER}"></script><script defer src="/js/lightbox.js?v={VER}"></script></body></html>""")
 
 
 def legal_pages():
@@ -775,7 +775,7 @@ def legal_pages():
 <main id="main"><section class="bhero"><div class="container"><p class="crumbs"><a href="/">Home</a> &rsaquo; {t}</p><h1>{t}: {BRAND}</h1><p class="dek">{E(d)}</p><div class="metarow"><span>Updated {TODAY}</span></div></div></section>
 <div class="post-layout container"><article class="post-body">{body}</article>
 <aside class="side"><details class="toc" open><summary>On this page</summary><ol>{toc}</ol></details></aside></div></main>
-{footer(True)}<script defer src="/js/blog.js?v={VER}"></script></body></html>""")
+{footer(True)}<script defer src="/js/blog.js?v={VER}"></script><script defer src="/js/lightbox.js?v={VER}"></script></body></html>""")
 
 
 def lastmods(urls):

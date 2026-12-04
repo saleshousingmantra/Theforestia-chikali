@@ -21,5 +21,8 @@ Facts come from the developer's brochure ("Coffeetable Dec - The Forestia", not 
 ## Scheduled release of guides
 `scripts/blog_schedule.json` (optional) can hold `{"release": {"YYYY-MM-DD": [slugs]}}`; run the build daily to publish gradually.
 
+## Image viewer
+`scripts/src/js/lightbox.js` is a reusable viewer: any element with `data-zoom="<image>"` opens it (pinch, double-tap, drag, wheel, Esc). It is loaded on the home page and every guide page and builds its own markup and CSS.
+
 ## Relative paths (works at a domain root and under a GitHub Pages sub-path)
 `scripts/build_all.sh` ends with `scripts/relativize.py`, which turns root-absolute links in every built page into relative ones (`../css/style.css`). Canonical, hreflang, og: and JSON-LD URLs stay absolute on https://theforestia.com. Always rebuild with `build_all.sh`, not `build_site.py` alone, or the pages go back to root-absolute links.

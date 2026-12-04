@@ -30,7 +30,7 @@ for f in glob.glob(R + "/**/*.html", recursive=True):
             out.append(part)
         return 'srcset="' + ", ".join(out) + '"'
 
-    h2 = re.sub(r'\b(href|src|data-src|poster)=(["\'])(/[^"\']*)\2', attr, h)
+    h2 = re.sub(r'\b(href|src|data-src|data-zoom|poster)=(["\'])(/[^"\']*)\2', attr, h)
     h2 = re.sub(r'\bsrcset="([^"]*)"', srcset, h2)
     if h2 != h:
         open(f, "w", encoding="utf8").write(h2)
