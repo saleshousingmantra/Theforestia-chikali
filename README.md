@@ -9,7 +9,7 @@ Facts come from the developer's brochure ("Coffeetable Dec - The Forestia", not 
 ## TODO before launch (nothing is invented; these are blank on purpose)
 - Possession date (neither the brochure nor the cost sheet states one).
 - Confirm the 779 sq ft home type: the cost sheet labels it 3 BHK, but the brochure plan has two bedrooms (see below).
-- Verified map pin: set `GEO` and `MAPQ` in `scripts/content.py`; geo meta and schema switch on automatically.
+- Map pin: deliberately NOT published (the client does not want the exact location shared). Keep `GEO = None` in `scripts/content.py`; only the region and place-name geo tags are used.
 - Relationship manager email: `DEFAULT_MANAGER_EMAIL` in `scripts/src/js/config.js` (name and phone are set: Sagar Hunde, 77190 69911).
 - Permission to use the brochure images and logo.
 - Social profiles / Google Business Profile for `sameAs`.
