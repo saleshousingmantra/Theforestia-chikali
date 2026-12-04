@@ -464,9 +464,13 @@ def home():
     faq = "".join(f'<details><summary>{E(f[0])}{chev}</summary><p>{E(f[1])}' + (f' <a href="{f[2]}">{E(f[3])}</a>' if len(f) > 2 else '') + '</p></details>' for f in FAQ)
     gl = [x for x in GUIDES if x["slug"] in ("living-in-chikhali-pune", "2-bhk-vs-3-bhk-the-forestia", "the-forestia-price-and-cost-sheet")]
     g6 = "".join(f'<button type="button" class="g-item zoom" data-zoom="/images/project/{f}.webp" data-alt="{E(A(IMGS[f][1]), True)}" aria-label="Enlarge {E(IMGS[f][0], True)}">'
-                 f'{img(f"/images/project/{f}.webp", A(IMGS[f][1]), sizes="(min-width: 1024px) 33vw, (min-width: 768px) 45vw, 86vw")}<span class="g-cap">{IMGS[f][0]}</span></button>' for f in HOME_GALLERY)
+                 f'{img(f"/images/project/{f}.webp", A(IMGS[f][1]), sizes="(min-width: 1024px) 33vw, (min-width: 768px) 45vw, 86vw")}<span class="g-cap"><b>{n:02d}</b>{IMGS[f][0]}</span></button>' for n, f in enumerate(HOME_GALLERY, 1))
     plans_html = "".join(f'<figure class="plan"><button type="button" class="zoom" data-zoom="/images/plans/{f}.webp" data-alt="{E(A(d), True)}" aria-label="Enlarge {E(t, True)}">'
                          f'{img(f"/images/plans/{f}.webp", A(d), sizes="(min-width: 1024px) 25vw, (min-width: 768px) 33vw, 46vw")}</button><figcaption>{t}</figcaption></figure>' for f, t, d in HOME_PLANS)
+    v3 = "".join(f'<figure class="v3-card rv"><button type="button" class="zoom" data-zoom="/images/plans/{f}.webp" data-alt="{E(A(d), True)}" aria-label="Enlarge {E(t, True)}">'
+                 f'{img(f"/images/plans/{f}.webp", A(d), sizes="(min-width: 900px) 46vw, 92vw")}<span class="zoom-hint">{ic("zoom")}Tap to enlarge</span></button>'
+                 f'<figcaption><strong>{t}</strong><button type="button" class="btn btn-gold btn-sm" data-open-modal data-plan="{k}">Enquire for {k}</button></figcaption></figure>'
+                 for f, t, d, k in [("isometric-view-2bhk", "2 BHK 3D view", "3D isometric view of the 2 BHK home", "2 BHK"), ("isometric-view-3bhk", "3 BHK 3D view", "3D isometric view of the 3 BHK home", "3 BHK")])
     glc = "".join(f'<li class="gl-card"><a href="{guide_path(x)}"><span class="gl-im">{blog_img(x, "(min-width: 1024px) 360px, 90vw")}</span>'
                   f'<span class="gl-tx"><strong>{E(x["title"])}</strong><span>{E(x["desc"])}</span><span class="gl-foot"><small>{read_min(x)} min read</small><b>Read guide {ic("arrow")}</b></span></span></a></li>' for x in gl)
     gs = {x["slug"]: x for x in GUIDES}
@@ -499,6 +503,24 @@ def home():
     </div>
     <div class="card form-card hero-form">{form("hero", "heroForm", "Request Call Back", title='Get <span class="hl">Price</span> &amp; Brochure')}</div>
   </div>
+</section>
+
+<section class="ad-band" aria-labelledby="adTitle">
+  <div class="container"><div class="ad-card rv">
+    {img("/images/project/live-exotic-model.webp", "A woman in an emerald gown resting on a green velvet sofa among indoor plants, from The Forestia Live Exotic campaign", cls="ad-img", sizes="(min-width: 1100px) 1100px, 100vw")}
+    <div class="ad-shade" aria-hidden="true"></div>
+    <div class="ad-copy">
+      <p class="ad-kicker">Now enquiring</p>
+      <h2 id="adTitle"><span class="ad-live">Live</span> <span class="ad-exotic">Exotic.</span> <span class="ad-live2">Live Forestia.</span></h2>
+      <p class="ad-sub">2 &amp; 3 BHK exotic homes and retail shops on Dehu-Alandi Road, Chikhali, Pune.</p>
+      <p class="ad-price">Total value from <strong>{inr(COST[0][2])}*</strong></p>
+      <div class="ad-actions">
+        <button class="btn btn-gold" data-open-modal>Enquire Now{ic("arrow")}</button>
+        <button class="btn btn-ghost" data-open-modal data-plan="3 BHK">{ic("file")}Get Cost Sheet</button>
+      </div>
+    </div>
+    <p class="ad-note">Campaign image supplied by the developer; for illustration only.</p>
+  </div></div>
 </section>
 
 <div class="container"><ul class="trust-strip rv">
@@ -546,6 +568,13 @@ def home():
   <p class="note rv">Plan drawings are supplied by the developer. Ask the sales team for the plan of the exact flat. Every plan prints the flat carpet area as per RERA, a sit-out, a dry balcony and a total carpet area. See <a href="/blog/the-forestia/the-forestia-floor-plans/">home types and areas</a> and the <a href="/blog/floor-plans/">floor plan guides</a>.</p>
 </div></section>
 
+<section class="section alt" id="views3d" aria-labelledby="v3Title"><div class="container">
+  <h2 id="v3Title" class="section-title rv">3D Floor <span class="hl">Views</span></h2>
+  <p class="lead rv">Isometric 3D views of the 2 BHK and 3 BHK homes, with the living room, balcony, kitchen, bedrooms and toilets laid out as in the developer's brochure.</p>
+  <div class="v3-grid">{v3}</div>
+  <p class="note rv">3D views are supplied by the developer to show the layout; furniture is indicative and the unit plans are the authority for sizes. Read <a href="/blog/the-forestia/the-forestia-floor-plans/">home types and areas</a>.</p>
+</div></section>
+
 <section class="section alt" id="amenities" aria-labelledby="amenTitle"><div class="container">
   <h2 id="amenTitle" class="section-title rv"><span class="hl">30+</span> Amenities at {NAME}</h2>
   <ul class="amenity-grid rv">{amg}</ul>
@@ -554,7 +583,9 @@ def home():
 
 <section class="section band" id="gallery" aria-labelledby="galleryTitle"><div class="container">
   <h2 id="galleryTitle" class="section-title light rv">Project <span class="hl">Gallery</span></h2>
-  <div class="gallery-scroll rv">{g6}</div>
+  <p class="lead light rv">Walk through the towers, the pool, the clubhouse, the rooftop and the play zones as the developer shows them.</p>
+  <div class="gallery-scroll gx rv">{g6}</div>
+  <p class="g-hint light" aria-hidden="true">Swipe to see more &rarr;</p>
   <p class="note light rv">Images are supplied by the developer. The final design may differ. Tap any image to enlarge.</p>
 </div></section>
 
