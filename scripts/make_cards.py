@@ -14,7 +14,7 @@ BOLD = next(p for p in ("/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf", "
 MED = next(p for p in ("/usr/share/fonts/opentype/inter/Inter-SemiBold.otf", "/usr/share/fonts/opentype/inter/Inter-Medium.otf") if os.path.exists(p))
 LOGO = Image.open(os.path.join(ROOT, "images/logo/forestia-logo-light.webp")).convert("RGBA")
 W, H = 1200, 630
-CAT_NAME = {"project": "Project guide", "locality": "Locality guide", "buying": "Buying guide", "topic": "Chikhali flat guide", "plans": "Floor plans", "amen": "Amenity guide"}
+CAT_NAME = {"project": "Project guide", "locality": "Locality guide", "buying": "Buying guide", "topic": "Chikhali flat guide", "tool": "Free calculator", "plans": "Floor plans", "amen": "Amenity guide"}
 
 
 def stat(g):
@@ -29,6 +29,8 @@ def stat(g):
         return "2 BHK  \u00b7  741\u2013779 sq ft total carpet"
     if s.startswith("3-bhk"):
         return "3 BHK  \u00b7  903\u2013904 sq ft total carpet"
+    if g["cat"] == "tool":
+        return "Free calculator  \u00b7  illustrative figures"
     if g["cat"] == "locality" or g["cat"] == "topic":
         return "Dehu-Alandi Road, Chikhali, Pune"
     if g["cat"] == "amen":

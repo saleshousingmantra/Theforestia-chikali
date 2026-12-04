@@ -5,11 +5,11 @@
 },
 "/about/": {
 "date": "2026-12-04",
-"hash": "fc2cd8c4451ffd3273843a183a436677"
+"hash": "cccaed7c22d9dcdd54aa911778364b77"
 },
 "/blog/": {
 "date": "2026-12-04",
-"hash": "21a88dd457eaf8f0e54e4e0693b9fabb"
+"hash": "928aa51ff3adc5f969d61d134fc7b412"
 },
 "/blog/amenity-guides/": {
 "date": "2026-12-04",
@@ -51,13 +51,25 @@
 "date": "2026-12-04",
 "hash": "967d8b014586088b2d33ed72b1c7b1be"
 },
+"/blog/calculators/": {
+"date": "2026-12-04",
+"hash": "96e07ec5bea68689ff1a7c663a656c47"
+},
+"/blog/calculators/home-loan-emi-calculator/": {
+"date": "2026-12-04",
+"hash": "f06bed2fd28233ae200ded3e5fe1bb57"
+},
+"/blog/calculators/total-flat-cost-calculator/": {
+"date": "2026-12-04",
+"hash": "8d6423c7140e7c8773cf962de340cd96"
+},
 "/blog/chikhali-flat-guides/": {
 "date": "2026-12-04",
-"hash": "ebe28a944fa9add66fe84449c34f0972"
+"hash": "cdc819ed5643140a5de4c44aa3e36a11"
 },
 "/blog/chikhali-flat-guides/flats-in-chikhali-pune/": {
 "date": "2026-12-04",
-"hash": "74fe351c6fe9e4c4b23ee616f4d446a3"
+"hash": "fae359a1630d99ad650c6bdcb832bbea"
 },
 "/blog/chikhali-flat-guides/flats-near-bhosari-midc-and-moshi/": {
 "date": "2026-12-04",
@@ -66,6 +78,22 @@
 "/blog/chikhali-flat-guides/flats-near-talawade-it-park-chikhali/": {
 "date": "2026-12-04",
 "hash": "a83774a63cbf43d0bdec2235ba75cbe6"
+},
+"/blog/chikhali-flat-guides/home-loan-checklist-for-a-chikhali-flat/": {
+"date": "2026-12-04",
+"hash": "4f7fa124e0251db15913da4debb16554"
+},
+"/blog/chikhali-flat-guides/the-forestia-brochure/": {
+"date": "2026-12-04",
+"hash": "22995fa4cca145ec17c398aeb380bdab"
+},
+"/blog/chikhali-flat-guides/the-forestia-possession-date/": {
+"date": "2026-12-04",
+"hash": "d18c9bd8a162874d436fbae1c1475c25"
+},
+"/blog/chikhali-flat-guides/the-forestia-site-visit-checklist/": {
+"date": "2026-12-04",
+"hash": "22a6ed0ac3e6ca0232f8bf3236102cbb"
 },
 "/blog/floor-plans/": {
 "date": "2026-12-04",
@@ -169,6 +197,6 @@
 },
 "/sitemap/": {
 "date": "2026-12-04",
-"hash": "192e06b5b0b624e080e009fee3083921"
+"hash": "4e7c9937559df377d755d153c697507c"
 }
 }

@@ -307,7 +307,7 @@ def amen_list():
     return "".join(f"<h3>{g}</h3><ul>" + "".join(f"<li>{a}</li>" for a in items) + "</ul>" for g, items in AMEN_GROUPS)
 
 
-CAT_LABEL = {"project": "Project page", "locality": "Locality guide", "buying": "Buying guide", "topic": "Chikhali flat guide", "plans": "Floor plan guide", "amen": "Amenity guide"}
+CAT_LABEL = {"project": "Project page", "locality": "Locality guide", "buying": "Buying guide", "topic": "Chikhali flat guide", "tool": "Calculator", "plans": "Floor plan guide", "amen": "Amenity guide"}
 
 
 def guide_path(g_):
@@ -657,7 +657,7 @@ def listing(path, title, desc, h1, dek, items, filt=False, crumb_name="Guides", 
     chips = ""
     if filt:
         chips = ('<div class="chips2" role="group" aria-label="Filter guides"><button type="button" class="on" data-cat="all">All guides</button><button type="button" data-cat="project">Project pages</button>'
-                 '<button type="button" data-cat="locality">Locality guides</button><button type="button" data-cat="buying">Buying guides</button><button type="button" data-cat="plans">Floor plans</button><button type="button" data-cat="amen">Amenity guides</button><button type="button" data-cat="topic">Chikhali flat guides</button></div><p class="count" aria-live="polite"></p>')
+                 '<button type="button" data-cat="locality">Locality guides</button><button type="button" data-cat="buying">Buying guides</button><button type="button" data-cat="plans">Floor plans</button><button type="button" data-cat="amen">Amenity guides</button><button type="button" data-cat="topic">Chikhali flat guides</button><button type="button" data-cat="tool">Calculators</button></div><p class="count" aria-live="polite"></p>')
     search = '<label class="search"><span class="sr-only">Search guides</span><input id="q" type="search" placeholder="Search guides, e.g. cost sheet, RERA, schools" autocomplete="off"></label>' if filt else ""
     h = head(title, desc, path, ld, blog=True)
     crumbs_html = '<p class="crumbs"><a href="/">Home</a>' + (' &rsaquo; <a href="/blog/">Guides</a>' if parent else "") + f' &rsaquo; {crumb_name}</p>'

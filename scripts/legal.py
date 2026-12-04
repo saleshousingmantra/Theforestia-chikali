@@ -44,7 +44,7 @@ COOKIE = ("Cookie Policy", "What cookies and similar storage this website uses, 
 
 ABOUT = ("About This Website", "Who runs this website, where its information comes from, how we keep it accurate and how to reach us.", """
 <h2 id="who">Who we are</h2>
-<p>This website presents The Forestia Chikhali, a residential project by Splendid Prestige Pro, Wamanbhau Developers and SK Gaikwad Construction on Dehu-Alandi Road, Chikhali, Pune. It is a marketing website that collects enquiries for the project's sales team, who help buyers with the cost sheet, floor plans and site visits. The developer's own site is <a href="https://www.ceratecgroup.com/" target="_blank" rel="noopener">ceratecgroup.com</a>.</p>
+<p>This website presents The Forestia Chikhali, a residential project by Splendid Prestige Pro, Wamanbhau Developers and SK Gaikwad Construction on Dehu-Alandi Road, Chikhali, Pune. It is a marketing website that collects enquiries for the project's sales team, who help buyers with the cost sheet, floor plans and site visits.</p>
 <h2 id="sources">Where the information comes from</h2>
 <ul><li>Carpet areas, home types, amenities, plans and distances come from the developer's brochure shared with the sales team. The brochure lists no prices.</li>
 <li>Calculations, such as room areas and the sale area at 40% loading, are our own arithmetic on the printed figures and are labelled as such.</li>

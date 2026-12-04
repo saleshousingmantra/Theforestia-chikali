@@ -141,6 +141,7 @@ CATS = {
     "buying": ("buying-guides", "Buying guides", "Compare 2 BHK and 3 BHK, read a cost sheet and use a new-launch checklist before you book."),
     "plans": ("floor-plans", "Floor plans", "Unit plans, room sizes and carpet-area breakdowns for every home type at The Forestia, Chikhali."),
     "amen": ("amenity-guides", "Amenity guides", "Pool, gyms, rooftop amenities, play zones and utilities at The Forestia, Chikhali, with what to ask about each."),
+    "tool": ("calculators", "Calculators", "Home loan EMI and total flat cost calculators for buyers at The Forestia, Chikhali, with illustrative figures only."),
     "topic": ("chikhali-flat-guides", "Chikhali flat guides", "Flats near Talawade IT Park, Bhosari MIDC and Moshi, and an overview of flats in Chikhali, Pune."),
 }
 
@@ -151,3 +152,4 @@ import guides_project  # noqa: E402,F401
 import guides_plans  # noqa: E402,F401
 import guides_amen  # noqa: E402,F401
 import guides_locality  # noqa: E402,F401
+import guides_tools  # noqa: E402,F401
