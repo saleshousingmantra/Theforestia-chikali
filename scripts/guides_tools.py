@@ -137,7 +137,7 @@ g("the-forestia-site-visit-checklist", "topic", "The Forestia Site Visit Checkli
 </ul>
 <h2 id="road">On the road</h2>
 <ol>
-<li>Drive from the Pune-Nashik Highway (about 1.6 km on the developer's chart) to the site on Dehu-Alandi Road and note the road width and traffic.</li>
+<li>Drive from the Pune-Nashik Highway (about 1.6 km on the developer's chart) to the site in Chikhali and note the road width and traffic.</li>
 <li>Look for the bus stand (about 500 m on the chart) and note the walk.</li>
 <li>Check how the road looks after rain if you can.</li>
 </ol>

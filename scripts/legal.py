@@ -3,7 +3,7 @@
 Update when analytics, ad pixels or chat widgets are added. Have it reviewed by a lawyer before launch."""
 PRIVACY = ("Privacy Policy", "How this website collects, uses and protects the details you share when you enquire about The Forestia Chikhali, Pune.", """
 <h2 id="who">Who runs this website</h2>
-<p>This website presents The Forestia Chikhali, a residential project by Splendid Prestige Pro LLP on Dehu-Alandi Road, Chikhali, Pune. It is a marketing website that collects enquiries for the project's sales team. This policy explains what we collect when you use it.</p>
+<p>This website presents The Forestia Chikhali, a residential project by Splendid Prestige Pro LLP in Chikhali, Pune. It is a marketing website that collects enquiries for the project's sales team. This policy explains what we collect when you use it.</p>
 <h2 id="collect">What we collect</h2>
 <ul><li><strong>Details you give us:</strong> your name, mobile number, email address and the home type you are interested in, when you submit an enquiry form.</li>
 <li><strong>Where you came from:</strong> the page or campaign that brought you here (for example a search result or an advertisement), kept for the visit so that we know which enquiry came from where.</li>
@@ -44,7 +44,7 @@ COOKIE = ("Cookie Policy", "What cookies and similar storage this website uses, 
 
 ABOUT = ("About This Website", "Who runs this website, where its information comes from, how we keep it accurate and how to reach us.", """
 <h2 id="who">Who we are</h2>
-<p>This website presents The Forestia Chikhali, a residential project by Splendid Prestige Pro LLP on Dehu-Alandi Road, Chikhali, Pune. It is a marketing website that collects enquiries for the project's sales team, who help buyers with the cost sheet, floor plans and site visits.</p>
+<p>This website presents The Forestia Chikhali, a residential project by Splendid Prestige Pro LLP in Chikhali, Pune. It is a marketing website that collects enquiries for the project's sales team, who help buyers with the cost sheet, floor plans and site visits.</p>
 <h2 id="sources">Where the information comes from</h2>
 <ul><li>Carpet areas, home types, amenities, plans and distances come from the developer's brochure shared with the sales team. Total values come from the developer's cost sheet.</li>
 <li>Calculations, such as room areas and the sale area at 40% loading, are our own arithmetic on the printed figures and are labelled as such.</li>

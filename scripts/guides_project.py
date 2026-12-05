@@ -7,15 +7,15 @@ RERA_ASK = ('The MahaRERA registration number is PM1260002602656; verify it on t
 
 # ---------------------------------------------------------------- project pages
 g("the-forestia-overview", "project",
-  "The Forestia Chikhali Overview: 2 & 3 BHK, Dehu-Alandi Rd",
-  "The Forestia at Chikhali, Pune: 2 and 3 BHK homes and retail shops on Dehu-Alandi Road, 2 acres, 3 towers of 21 floors, 5 wings and 30+ amenities.",
-  ["2 acres, 3 towers of 21 floors, 5 wings and retail shops, on Dehu-Alandi Road in Chikhali.",
+  "The Forestia Chikhali Overview: 2 & 3 BHK Flats",
+  "The Forestia at Chikhali, Pune: 2 and 3 BHK homes and retail shops in Chikhali, 2 acres, 3 towers of 21 floors, 5 wings and 30+ amenities.",
+  ["2 acres, 3 towers of 21 floors, 5 wings and retail shops, in Chikhali.",
    "2 BHK (741 to 779 sq ft total carpet) and 3 BHK (903 to 904 sq ft total carpet).",
    "30+ amenities, including a pool, two gyms and a rooftop with a stargazing deck.",
    "Cost sheet totals are listed; the brochure states no possession date, so verify it in writing."],
   """
 <h2 id="at-a-glance">The Forestia at a glance</h2>
-<p>The Forestia is a residential project on Dehu-Alandi Road in Chikhali, Pune, presented under the line "Live Exotic. Live Forestia." The brochure describes it as 2 and 3 BHK exotic homes with retail shops, forest-themed landscaping and 30+ resort-style amenities, with seamless city connectivity. It is a project by Splendid Prestige Pro LLP, with Housing Mantra named as strategic partner.</p>
+<p>The Forestia is a residential project in Chikhali, Pune, presented under the line "Live Exotic. Live Forestia." The brochure describes it as 2 and 3 BHK exotic homes with retail shops, forest-themed landscaping and 30+ resort-style amenities, with seamless city connectivity. It is a project by Splendid Prestige Pro LLP, with Housing Mantra named as strategic partner.</p>
 @@SNAPSHOT@@
 <h2 id="gallery">What the project looks like</h2>
 @@IMG:tower-evening-view@@

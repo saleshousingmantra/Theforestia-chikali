@@ -15,14 +15,14 @@ COMPILED = ('<p><strong>How we compiled this guide:</strong> distances come from
 
 g("living-in-chikhali-pune", "locality",
   "Living in Chikhali, Pune: Location, Roads and Daily Life",
-  "Living at The Forestia in Chikhali, Pune: Dehu-Alandi Road, the Pune-Nashik Highway at 1.6 km, MIDC job areas, schools, malls and how to test the commute.",
-  ["The Forestia is on Dehu-Alandi Road in Chikhali, with the Pune-Nashik Highway about 1.6 km away.",
+  "Living at The Forestia in Chikhali, Pune: the Pune-Nashik Highway at 1.6 km, MIDC job areas, schools, malls and how to test the commute.",
+  ["The Forestia is in Chikhali, with the Pune-Nashik Highway about 1.6 km away.",
    "Bhosari MIDC and Talawade IT Park are about 5 km away, according to the developer.",
    "A bus stand is listed at about 500 m.",
    "Test the commute at your own hours before you decide."],
   """
 <h2 id="where">Where The Forestia is</h2>
-<p>The Forestia is on Dehu-Alandi Road in Chikhali, in the Pimpri-Chinchwad part of the Pune region. The site address in the brochure is """ + C.ADDRESS + """. Chikhali sits between the Pune-Nashik Highway and the industrial belt of Bhosari, Talawade and Chakan, so many residents live close to work.</p>
+<p>The Forestia is in Chikhali, in the Pimpri-Chinchwad part of the Pune region. The site address in the brochure is """ + C.ADDRESS + """. Chikhali sits between the Pune-Nashik Highway and the industrial belt of Bhosari, Talawade and Chakan, so many residents live close to work.</p>
 <h2 id="roads">Roads and highways</h2>
 <p>The developer's chart lists the Pune-Nashik Highway at about 1.6 km, Spine Road at about 6.2 km, a proposed 90 m ring road at about 8 km, the Pune-Mumbai Highway at about 12 km and the Pune-Mumbai Expressway at about 19 km. Proposed roads are not built roads, so treat the ring road as a possibility and ask for its status. See all the distances in <a href="/blog/locality/getting-around-chikhali/">getting around Chikhali</a>.</p>
 <h2 id="work">Work close by</h2>
@@ -40,7 +40,7 @@ g("living-in-chikhali-pune", "locality",
 </ol>
 <h2 id="ask">What to ask about the area</h2>
 <ul>
-<li>What is the width and condition of Dehu-Alandi Road at the project, and is it being widened?</li>
+<li>What is the width and condition of the approach road at the project, and is it being widened?</li>
 <li>Where do company or school buses stop near the project?</li>
 <li>Which proposed roads or the metro matter to you, and what is their stated status?</li>
 </ul>
@@ -151,7 +151,7 @@ g("jobs-and-industrial-areas-near-chikhali", "locality",
 <h2 id="ask">What to ask</h2>
 <ul>
 <li>Where do company buses pick up near the project?</li>
-<li>How does Dehu-Alandi Road behave at shift-change hours?</li>
+<li>How does the approach road behave at shift-change hours?</li>
 <li>Which of the proposed roads would shorten your commute, and are they built?</li>
 </ul>
 <p>Read the <a href="/blog/chikhali-flat-guides/flats-near-talawade-it-park-chikhali/">flats near Talawade IT Park</a> guide and the <a href="/blog/locality/getting-around-chikhali/">full distance list</a>.</p>
@@ -209,14 +209,14 @@ g("flats-near-bhosari-midc-and-moshi", "topic",
 
 g("flats-in-chikhali-pune", "topic",
   "Flats in Chikhali, Pune: 2 and 3 BHK at The Forestia",
-  "Flats in Chikhali, Pune: The Forestia on Dehu-Alandi Road offers 2 and 3 BHK homes and retail shops, with 30+ amenities, areas and a buyer's checklist.",
+  "Flats in Chikhali, Pune: The Forestia in Chikhali offers 2 and 3 BHK homes and retail shops, with 30+ amenities, areas and a buyer's checklist.",
   ["The Forestia offers 2 BHK (741 to 779 sq ft) and 3 BHK (904 sq ft) in Chikhali.",
    "It has 2 acres, 3 towers of 21 floors, 5 wings, 30+ amenities and 18 shops.",
-   "Dehu-Alandi Road, with the Pune-Nashik Highway about 1.6 km away.",
+   "In Chikhali, with the Pune-Nashik Highway about 1.6 km away.",
    "Verify RERA, get a written cost sheet and test the commute."],
   """
 <h2 id="overview">Flats in Chikhali</h2>
-<p>Chikhali, in Pimpri-Chinchwad, is a residential area close to the industrial belt of Bhosari, Talawade and Chakan. If you are looking for a flat here, The Forestia on Dehu-Alandi Road is one new project to compare. It offers 2 and 3 BHK homes and retail shops, in 3 towers of 21 floors on 2 acres.</p>
+<p>Chikhali, in Pimpri-Chinchwad, is a residential area close to the industrial belt of Bhosari, Talawade and Chakan. If you are looking for a flat here, The Forestia in Chikhali is one new project to compare. It offers 2 and 3 BHK homes and retail shops, in 3 towers of 21 floors on 2 acres.</p>
 <h2 id="the-homes">The homes</h2>
 @@UNITTABLE@@
 <p>Read <a href="/blog/the-forestia/2-bhk-flats-in-chikhali-pune/">2 BHK flats</a>, <a href="/blog/the-forestia/3-bhk-flats-in-chikhali-pune/">3 BHK flats</a> and the room-by-room <a href="/blog/floor-plans/">floor plan guides</a>.</p>

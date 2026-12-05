@@ -54,9 +54,9 @@ x("malls-cinemas-and-shopping-near-chikhali", f"""
 {ul(["Which categories of shops are planned in the 18-shop layout?", "Will there be a pharmacy or clinic, and when?", "Is there a delivery gate and parking for delivery riders?", "Are the shops sold already, or will the choice of shops be controlled by the developer?"])}
 """)
 
-x("dehu-alandi-road-and-patil-nagar-chikhali", f"""
+x("patil-nagar-chikhali-forestia-address", f"""
 <h2 id="first-visit">Your first visit: a short plan</h2>
-<p>Start from the Pune-Nashik Highway, about {D['Pune-Nashik Highway']:g} km from the project, and note the time and the traffic as you turn onto Dehu-Alandi Road. Look for Santpeeth School, the landmark in the address, and for the bus stand at about {D['Bus stand']:g} km. Record the time the drive takes at your own commute hour, and note what the last turn looks like at dusk, because that is when you will often return home.</p>
+<p>Start from the Pune-Nashik Highway, about {D['Pune-Nashik Highway']:g} km from the project, and note the time and the traffic as you turn off the highway towards Patil Nagar. Look for Santpeeth School, the landmark in the address, and for the bus stand at about {D['Bus stand']:g} km. Record the time the drive takes at your own commute hour, and note what the last turn looks like at dusk, because that is when you will often return home.</p>
 <h2 id="ask-site">Questions to ask at the site</h2>
 {ul(["Which gate will residents use, and which will be for deliveries?", "Is the approach road widening or being repaired, and by whom?", "Where does the nearest bus stop sit relative to the entrance?", "What is the stage of work on the surrounding plots?"])}
 <p>Photograph the road, the entrance and the surroundings with the date, so that you can compare them when the project is complete.</p>

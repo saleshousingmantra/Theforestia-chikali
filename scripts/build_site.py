@@ -88,12 +88,12 @@ def brand(cls="brand", href="/"):
 # ------------------------------------------------------------------ head
 def head(title, desc, path, jsonld, robots="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1", og_image=OG, type_="website", blog=False, preload="", keywords=None, og_alt=None):
     url = DOMAIN + path
-    og_alt = og_alt or f"{SHORT}: 2 and 3 BHK homes on Dehu-Alandi Road, Pune"
+    og_alt = og_alt or f"{SHORT}: 2 and 3 BHK homes on Pune"
     assert len(title) <= 60, (len(title), title)
     assert len(desc) <= 160, (len(desc), desc)
     ld = "\n".join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False, separators=(",", ":"))}</script>' for j in jsonld)
     cssfile = "blog" if blog else "style"
-    kw = keywords or ", ".join([re.sub(r"\s*\|.*$", "", title), "The Forestia Chikhali", "The Forestia", "flats in Chikhali Pune", "Dehu-Alandi Road flats", "2 BHK 3 BHK Chikhali"])
+    kw = keywords or ", ".join([re.sub(r"\s*\|.*$", "", title), "The Forestia Chikhali", "The Forestia", "flats in Chikhali Pune", "2 BHK 3 BHK Chikhali"])
     place_tags = geo_tags = ""
     if GEO:
         lat, lon = GEO
@@ -213,7 +213,7 @@ def footer(blog=False):
     return f"""<footer class="site-footer"><div class="container footer-inner">
 {brand("footer-brand")}
 <p class="footer-tag">by {DEV}</p>
-<p class="footer-loc">{ic("pin")}Dehu-Alandi Road, Chikhali, Pune</p>
+<p class="footer-loc">{ic("pin")}Chikhali, Pune</p>
 <span class="footer-rule" aria-hidden="true"></span>
 <nav class="footer-links" aria-label="Footer">{links}</nav>
 {cta}
@@ -426,8 +426,8 @@ def price_products():
 
 
 def home():
-    title = "The Forestia Chikhali, Pune | 2 & 3 BHK, Dehu-Alandi Road"
-    desc = "The Forestia Pune by Splendid Prestige: 2 & 3 BHK homes of 741–904 sq ft carpet at Chikhali, Dehu-Alandi Road, 2 acres, 3 towers, 30+ amenities."
+    title = "The Forestia Chikhali, Pune | 2 & 3 BHK Flats"
+    desc = "The Forestia Pune by Splendid Prestige: 2 & 3 BHK homes of 741–904 sq ft carpet at Chikhali, Pune, 2 acres, 3 towers, 30+ amenities."
     faq_ld = {"@type": "FAQPage", "@id": DOMAIN + "/#faq", "mainEntity": [{"@type": "Question", "name": f[0], "acceptedAnswer": {"@type": "Answer", "text": f[1] + (" " + f[3] if len(f) > 2 else "")}} for f in FAQ]}
     proj = DOMAIN + "/#residence"
     amen = list(AMEN_ICONS)
@@ -436,12 +436,12 @@ def home():
         aid = DOMAIN + "/#apt-" + x["g"].split()[0].lower() + "-bhk"
         apts.append({"@type": "Apartment", "@id": aid, "name": f'{x["g"]} at {SHORT}', "numberOfBedrooms": x["beds"],
                      "floorSize": {"@type": "QuantitativeValue", "minValue": x["lo"], "maxValue": x["hi"], "unitCode": "FTK", "unitText": "sq ft (total carpet area)"}})
-    resid = {"@type": ["ApartmentComplex", "Residence"], "@id": proj, "name": SHORT, "alternateName": [NAME, "The Forestia", "The Forestia Pune", "Splendid Prestige The Forestia", "The Forestia Dehu-Alandi Road"],
-             "description": f"{NAME} by {DEV}: a residential project on Dehu-Alandi Road, Chikhali, Pune with 2 BHK and 3 BHK homes, retail shops and 30+ amenities, on 2 acres with 3 towers of 21 floors.",
+    resid = {"@type": ["ApartmentComplex", "Residence"], "@id": proj, "name": SHORT, "alternateName": [NAME, "The Forestia", "The Forestia Pune", "Splendid Prestige The Forestia"],
+             "description": f"{NAME} by {DEV}: a residential project in Chikhali, Pune with 2 BHK and 3 BHK homes, retail shops and 30+ amenities, on 2 acres with 3 towers of 21 floors.",
              "url": DOMAIN + "/", "image": [OG],
              "address": {"@type": "PostalAddress", "streetAddress": ADDRESS, "addressLocality": "Chikhali, Pune", "addressRegion": "Maharashtra", "postalCode": "411062", "addressCountry": "IN"},
              "hasMap": MAPLINK, "containedInPlace": {"@type": "Place", "name": "Chikhali, Pimpri-Chinchwad, Pune"}, "tourBookingPage": DOMAIN + "/#contact",
-             "keywords": "The Forestia, The Forestia Chikhali, flats in Chikhali, 2 BHK Chikhali, 3 BHK Chikhali, Dehu-Alandi Road flats, Chikhali Pune",
+             "keywords": "The Forestia, The Forestia Chikhali, flats in Chikhali, 2 BHK Chikhali, 3 BHK Chikhali, Chikhali Pune",
              "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": a, "value": True} for a in amen],
              "containsPlace": [{"@id": a["@id"]} for a in apts], "brand": {"@type": "Brand", "name": NAME}}
     if GEO:
@@ -452,7 +452,7 @@ def home():
         {"@type": ["WebPage", "RealEstateListing"], "@id": DOMAIN + "/#webpage", "url": DOMAIN + "/", "name": title, "isPartOf": {"@id": DOMAIN + "/#website"}, "about": {"@id": proj},
          "primaryImageOfPage": {"@id": DOMAIN + "/#img-hero"}, "inLanguage": "en-IN", "datePosted": TODAY},
         resid, *apts, *price_products(),
-        {"@type": "ImageObject", "@id": DOMAIN + "/#img-hero", "contentUrl": OG, "url": OG, "caption": f"{SHORT}: 2 and 3 BHK homes on Dehu-Alandi Road", "width": 1200, "height": 630},
+        {"@type": "ImageObject", "@id": DOMAIN + "/#img-hero", "contentUrl": OG, "url": OG, "caption": f"{SHORT}: 2 and 3 BHK homes in Chikhali", "width": 1200, "height": 630},
         {"@type": "ItemList", "name": f"{NAME} project pages", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": g_["title"], "url": DOMAIN + guide_path(g_)} for i, g_ in enumerate([x for x in GUIDES if x["cat"] == "project"])]},
         crumbs([("Pune Real Estate", "/"), ("Chikhali", "/"), (NAME, "/")]),
         faq_ld]}]
@@ -506,7 +506,7 @@ def home():
   <div class="container hero-grid">
     <div class="hero-copy">
       <p class="badge-pill"><span class="pulse" aria-hidden="true"></span>2 &amp; 3 BHK &middot; Chikhali, Pune</p>
-      <h1 id="heroTitle"><span class="h1-a">The Forestia Chikhali</span> <span class="h1-b">Dehu-Alandi Road, Pune</span> <span class="h1-c">Live Exotic. Live Forestia. 2 &amp; 3 BHK Homes</span></h1>
+      <h1 id="heroTitle"><span class="h1-a">The Forestia Chikhali</span> <span class="h1-b">Pune</span> <span class="h1-c">Live Exotic. Live Forestia. 2 &amp; 3 BHK Homes</span></h1>
       <p class="tagline">Exotic homes and retail shops, by {DEV}</p>
       <ul class="hero-points">
         <li>{ic("building")}<span>2 &amp; 3 BHK<br>741 – 904 sq.ft.</span></li>
@@ -525,7 +525,7 @@ def home():
 
 <div class="container"><ul class="trust-strip rv">
   <li>{ic("building")}<span><small>By</small>Splendid Prestige Pro LLP</span></li>
-  <li>{ic("pin")}<span><small>Location</small>Dehu-Alandi Road, Chikhali</span></li>
+  <li>{ic("pin")}<span><small>Location</small>Chikhali</span></li>
   <li class="hl-cell">{ic("calendar")}<span><small>Status</small>Enquiries Open</span></li>
 </ul></div>
 
@@ -554,7 +554,7 @@ def home():
 <section class="section alt" id="overview" aria-labelledby="overviewTitle"><div class="container">
   <h2 id="overviewTitle" class="section-title rv">{NAME} <span class="hl">Project Overview</span></h2>
   <div class="overview single rv"><div class="ov-text">
-    <p>{NAME} is a residential project by <strong>{DEV}</strong> on <strong>Dehu-Alandi Road in Chikhali, Pune</strong>. People also search for it as The Forestia Pune or Splendid Prestige The Forestia. The brochure describes a 2-acre development with 3 towers of 21 floors, 5 wings, 2 BHK and 3 BHK homes, retail shops and 30+ amenities, under the line "Live Exotic. Live Forestia."</p>
+    <p>{NAME} is a residential project by <strong>{DEV}</strong> in <strong>Chikhali, Pune</strong>. People also search for it as The Forestia Pune or Splendid Prestige The Forestia. The brochure describes a 2-acre development with 3 towers of 21 floors, 5 wings, 2 BHK and 3 BHK homes, retail shops and 30+ amenities, under the line "Live Exotic. Live Forestia."</p>
     <p>The towers are set among forest-style landscaping, with a swimming pool, a clubhouse, a jungle-themed play zone and a rooftop level with a stargazing deck, an amphitheatre and a library. The retail layout shows 18 shops along the road. Read the full <a href="/blog/the-forestia/the-forestia-overview/">project overview</a>.</p>
     <p>The MahaRERA registration number is <strong>{RERA_NO}</strong>. The brochure does not state a possession date, so please ask the sales team for it in writing before you pay any token.</p>
   </div></div>
@@ -597,7 +597,7 @@ def home():
   <h2 id="locTitle" class="section-title rv">Location &amp; <span class="hl">Connectivity</span></h2>
   <div class="loc-grid">
     <div class="rv">
-      <p class="loc-head">{ic("pin")}Dehu-Alandi Road, Chikhali, Pune</p>
+      <p class="loc-head">{ic("pin")}Chikhali, Pune</p>
       <address class="loc-addr">{ADDRESS}</address>
       <p class="note">Category-wise distances are below, as the developer lists them. Use Google Maps for current travel times. Read <a href="/blog/locality/getting-around-chikhali/">getting around Chikhali</a>.</p>
       <a class="btn btn-outline btn-sm" href="{MAPLINK}" target="_blank" rel="noopener">{ic("map")}View on Google Maps</a>
@@ -830,7 +830,7 @@ def static_files():
     ks = [("Home", "/"), ("Overview", "/blog/the-forestia/the-forestia-overview/"), ("Price and cost sheet", "/blog/the-forestia/the-forestia-price-and-cost-sheet/"), ("Home types and areas", "/blog/the-forestia/the-forestia-floor-plans/"),
           ("RERA details", "/blog/the-forestia/the-forestia-rera-details/"), ("Amenities", "/blog/the-forestia/the-forestia-amenities/"),
           ("All guides", "/blog/"), ("Floor plans by type and area", "/blog/floor-plans/"), ("Amenity guides", "/blog/amenity-guides/"), ("Locality guides", "/blog/locality/"), ("Chikhali flat guides", "/blog/chikhali-flat-guides/"), ("About this site", "/about/")]
-    w("llms.txt", f"# {NAME}\n\n> {NAME} by {DEV}: 2 and 3 BHK homes and retail shops on Dehu-Alandi Road, Chikhali, Pune. Areas come from the developer's brochure; prices are the total package from the developer's cost sheet; the brochure states no possession date, so verify it in writing. MahaRERA: {RERA_NO}.\n\n## Key pages\n\n" + "\n".join(f"- [{n}]({DOMAIN}{p})" for n, p in ks) + "\n")
+    w("llms.txt", f"# {NAME}\n\n> {NAME} by {DEV}: 2 and 3 BHK homes and retail shops in Chikhali, Pune. Areas come from the developer's brochure; prices are the total package from the developer's cost sheet; the brochure states no possession date, so verify it in writing. MahaRERA: {RERA_NO}.\n\n## Key pages\n\n" + "\n".join(f"- [{n}]({DOMAIN}{p})" for n, p in ks) + "\n")
     w("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\n")
     w("manifest.webmanifest", json.dumps({"name": SHORT, "short_name": NAME, "start_url": "/", "display": "standalone", "background_color": "#ffffff", "theme_color": THEME,
                                           "icons": [{"src": "/images/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/images/icon-512.png", "sizes": "512x512", "type": "image/png"}]}, indent=2))

@@ -28,7 +28,7 @@ g("chikhali-to-pimpri-chinchwad-distances", "locality",
    "Test the route at your own hours before you decide."],
   f"""
 <h2 id="why">Why Pimpri Chinchwad matters from Chikhali</h2>
-<p>Chikhali sits at the edge of the Pimpri-Chinchwad urban area, which means many daily needs are a short drive away even though the project itself is on Dehu-Alandi Road. The Forestia's brochure includes a location chart with rings of distances. This guide groups the Pimpri and Chinchwad entries so you can see them in one place. All figures are the developer's approximate distances in kilometres, not our measurements.</p>
+<p>Chikhali sits at the edge of the Pimpri-Chinchwad urban area, which means many daily needs are a short drive away even though the project itself is in Chikhali. The Forestia's brochure includes a location chart with rings of distances. This guide groups the Pimpri and Chinchwad entries so you can see them in one place. All figures are the developer's approximate distances in kilometres, not our measurements.</p>
 <h2 id="metro">Metro and transport</h2>
 <p>The chart lists a metro station at Pimpri at about {D['Metro station, Pimpri']} km, a bus stand at about {D['Bus stand']} km and the Pune-Nashik Highway at about {D['Pune-Nashik Highway']} km. The bus stand is the nearest of these; the metro station needs a drive or a feeder. Check the current metro timings and the route from the project yourself, and see <a href="/blog/locality/getting-around-chikhali/">getting around Chikhali</a>.</p>
 <h2 id="work">Work in Pimpri and Chinchwad</h2>
@@ -65,7 +65,7 @@ g("chikhali-airport-expressway-and-highway-connectivity", "locality",
 <h2 id="why">Why connectivity matters</h2>
 <p>For many buyers the question is not just how far the office is, but how easily the family can reach the airport, the expressway to Mumbai or the highway to Nashik. The Forestia's location chart lists the main roads with approximate distances. This guide collects them and separates built roads from proposed ones.</p>
 <h2 id="local">Local roads</h2>
-<p>The project is off Dehu-Alandi Road at Patil Nagar, near Santpeeth School. The chart lists the Pune-Nashik Highway at about {D['Pune-Nashik Highway']} km and Spine Road at about {D['Spine Road']} km. Ask the sales team about the width and condition of the approach road, and drive it yourself at peak hour. See <a href="/blog/locality/dehu-alandi-road-and-patil-nagar-chikhali/">Dehu-Alandi Road and Patil Nagar</a>.</p>
+<p>The project is at Patil Nagar, near Santpeeth School. The chart lists the Pune-Nashik Highway at about {D['Pune-Nashik Highway']} km and Spine Road at about {D['Spine Road']} km. Ask the sales team about the width and condition of the approach road, and drive it yourself at peak hour. See <a href="/blog/locality/patil-nagar-chikhali-forestia-address/">Patil Nagar and the Forestia address</a>.</p>
 <h2 id="highways">Highways and the expressway</h2>
 <p>The Pune-Mumbai Highway is listed at about {D['Pune-Mumbai Highway']} km and the Pune-Mumbai Expressway at about {D['Pune-Mumbai Expressway']} km. If you travel to Mumbai often, these distances matter more than the distance to the nearest mall. Check the current toll and the real drive time on a map app at the hour you would travel.</p>
 <h2 id="ring">The proposed ring road</h2>
@@ -193,18 +193,18 @@ g("malls-cinemas-and-shopping-near-chikhali", "locality",
 </ul>
 """ + SRC + CTA)
 
-g("dehu-alandi-road-and-patil-nagar-chikhali", "locality",
-  "Dehu-Alandi Road and Patil Nagar: Forestia Address",
-  "The address of The Forestia in Chikhali: S. No. 741 near Santpeeth School off Dehu-Alandi Road, Patil Nagar, with distances to the bus stand and highway.",
-  ["The address is S. No. 741, near Santpeeth School, off Dehu-Alandi Road, Patil Nagar, Chikhali, Pune 411062.",
+g("patil-nagar-chikhali-forestia-address", "locality",
+  "Patil Nagar, Chikhali: The Forestia Address",
+  "The address of The Forestia in Chikhali: S. No. 741 near Santpeeth School Patil Nagar, with distances to the bus stand and highway.",
+  ["The address is S. No. 741, near Santpeeth School, Patil Nagar, Chikhali, Pune 411062.",
    f"The bus stand is about {D['Bus stand']} km and the Pune-Nashik Highway about {D['Pune-Nashik Highway']} km.",
    "Check the approach road yourself.",
    "Exact map coordinates are not published on this site."],
   f"""
 <h2 id="address">The address</h2>
-<p>The Forestia is at {C.ADDRESS}. The address uses Santpeeth School as a landmark, and the project is off Dehu-Alandi Road in the Patil Nagar area of Chikhali. This guide explains what that means for getting there and what to check on the ground. We have not published exact map coordinates on this site; use the address and the Google Maps link to find the area, and ask the sales team to share the site location when you visit.</p>
-<h2 id="road">Dehu-Alandi Road</h2>
-<p>Dehu-Alandi Road connects the Dehu and Alandi areas through Chikhali. The developer's chart lists the Pune-Nashik Highway at about {D['Pune-Nashik Highway']} km from the project, and Spine Road at about {D['Spine Road']} km. When you visit, look at the width of the road, the footpaths, the lighting and the traffic at your normal commute hour.</p>
+<p>The Forestia is at {C.ADDRESS}. The address uses Santpeeth School as a landmark, and the project is in the Patil Nagar area of Chikhali. This guide explains what that means for getting there and what to check on the ground. We have not published exact map coordinates on this site; use the address and the Google Maps link to find the area, and ask the sales team to share the site location when you visit.</p>
+<h2 id="road">The approach road</h2>
+<p>The developer's chart lists the Pune-Nashik Highway at about {D['Pune-Nashik Highway']} km from the project, and Spine Road at about {D['Spine Road']} km. When you visit, look at the width of the road, the footpaths, the lighting and the traffic at your normal commute hour.</p>
 <h2 id="landmarks">Landmarks and nearby facilities</h2>
 <ul>
 <li>Santpeeth School is the landmark in the address.</li>
@@ -334,7 +334,7 @@ g("living-near-the-industrial-belt-in-chikhali", "topic",
 <li>A wide choice of shops and services that serve a working population.</li>
 </ul>
 <h2 id="traffic">Traffic and heavy vehicles</h2>
-<p>Industrial roads carry trucks and buses. Visit the approach road at shift-change hours, which are often early morning and evening, and see how much heavy traffic there is. Note whether the road at the project is shared with trucks. The project is off Dehu-Alandi Road; see <a href="/blog/locality/dehu-alandi-road-and-patil-nagar-chikhali/">Dehu-Alandi Road and Patil Nagar</a>.</p>
+<p>Industrial roads carry trucks and buses. Visit the approach road at shift-change hours, which are often early morning and evening, and see how much heavy traffic there is. Note whether the road at the project is shared with trucks. The project is at Patil Nagar; see <a href="/blog/locality/patil-nagar-chikhali-forestia-address/">Patil Nagar and the Forestia address</a>.</p>
 <h2 id="noise">Noise and air</h2>
 <p>Stand at the site on a weekday and listen. Check which way the wind usually blows from the nearest industrial area and whether there are visible plumes or dust. This is a general check, not a measurement: for a definitive view, look for published air-quality data for the area from official sources. Ask the sales team whether the project has any buffer planting or noise-reducing design; the brochure shows forest-style landscaping but does not make claims about air or noise.</p>
 <h2 id="water">Water and infrastructure</h2>

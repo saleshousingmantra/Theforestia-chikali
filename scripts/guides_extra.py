@@ -107,7 +107,7 @@ x("the-forestia-retail-shops", """
 <h2 id="more-resident">What shops mean for residents</h2>
 <p>A retail street at the foot of the towers can bring daily needs close, such as groceries, pharmacy or a salon, depending on who takes the shops. It also brings footfall, delivery vehicles and evening noise. Ask which shop uses are planned or restricted, what the operating hours will be and how the shop entrances are separated from the residential entrance.</p>
 <h2 id="more-investor">If you are looking at a shop as an investment</h2>
-""" + ul(["Ask for the carpet area, the saleable area and the loading, because the brochure notes shop areas differently from homes.", "Ask the total payable and the expected maintenance charge for commercial units.", "Compare the frontage, the corner positions and the visibility from Dehu-Alandi Road.", "Check how many shops there are (the layout shows 18) and what the competing retail nearby looks like.", "Do not rely on any rental figure that is not in writing."]) + """
+""" + ul(["Ask for the carpet area, the saleable area and the loading, because the brochure notes shop areas differently from homes.", "Ask the total payable and the expected maintenance charge for commercial units.", "Compare the frontage, the corner positions and the visibility from the main road.", "Check how many shops there are (the layout shows 18) and what the competing retail nearby looks like.", "Do not rely on any rental figure that is not in writing."]) + """
 <h2 id="more-visit">On a visit</h2>
 <p>Stand on the road and look at the frontage the way a customer would. Check parking for visitors and where delivery vehicles will stop.</p>""")
 
@@ -297,7 +297,7 @@ add("flats-near-talawade-it-park-chikhali", """
 <h2 id="more-routes">Testing the route properly</h2>
 <p>Use a map app and set the start as the project and the end as your office gate, then check the estimated time at your real start time on a Monday morning, a Wednesday evening and a Friday evening. Write down the three numbers and the longest of them. Repeat it with the other flats you are considering, so you compare like with like.</p>
 <h2 id="more-shuttle">Company transport</h2>
-<p>Many IT parks run shuttle services along main roads. Ask your HR team whether a route covers Dehu-Alandi Road and where the nearest pick-up is. A reliable shuttle changes the value of a flat's location much more than a few kilometres of distance.</p>
+<p>Many IT parks run shuttle services along main roads. Ask your HR team whether a route covers Chikhali and where the nearest pick-up is. A reliable shuttle changes the value of a flat's location much more than a few kilometres of distance.</p>
 <h2 id="more-life">Beyond the commute</h2>
 <p>Look at the daily needs close to the home too: the bus stand at about 500 m on the chart, the retail shops on site and the hospitals and schools listed in the <a href="/blog/locality/schools-colleges-and-hospitals-near-chikhali/">schools and hospitals guide</a>.</p>""")
 

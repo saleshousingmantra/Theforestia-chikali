@@ -38,7 +38,7 @@ SRC = ('<p><strong>About the numbers:</strong> distances come from the location 
 P = {
  "chikhali": dict(
     name="Chikhali", hub="Chikhali, Pune",
-    daily=f"The Forestia is on Dehu-Alandi Road in Chikhali itself, so for a buyer already living or working here nothing on the chart is a long way off. The bus stand is listed at about {D['Bus stand']} km and the Pune-Nashik Highway at about {D['Pune-Nashik Highway']} km. Sterling School is listed at about {D['Sterling School']} km and DMart in Moshi at about {D['DMart, Moshi']} km.",
+    daily=f"The Forestia is in Chikhali itself, so for a buyer already living or working here nothing on the chart is a long way off. The bus stand is listed at about {D['Bus stand']} km and the Pune-Nashik Highway at about {D['Pune-Nashik Highway']} km. Sterling School is listed at about {D['Sterling School']} km and DMart in Moshi at about {D['DMart, Moshi']} km.",
     steps=["Open the project on Maps and set your office or your children's school as the destination.", "Check the stretch to the Pune-Nashik Highway at your own leaving time, because that is where most trips join a bigger road.", "Walk or drive the last stretch to the site to judge the approach road yourself."],
  ),
  "moshi": dict(
@@ -71,7 +71,7 @@ P = {
  ),
  "pune": dict(
     name="Pune", hub="Pune",
-    intro=f"Buyers searching for flats in Pune are often looking at a whole city, while The Forestia is in one corner of it: Chikhali, on Dehu-Alandi Road in the north-west of the Pune region. The developer's chart helps put the project on the city map with a few long-distance entries: the Pune-Mumbai Highway at about {D['Pune-Mumbai Highway']} km, the Pune-Mumbai Expressway at about {D['Pune-Mumbai Expressway']} km, the airport at about {D['Airport']} km and Hinjewadi IT Park at about {D['Hinjewadi IT Park']} km.",
+    intro=f"Buyers searching for flats in Pune are often looking at a whole city, while The Forestia is in one corner of it: Chikhali, in the north-west of the Pune region. The developer's chart helps put the project on the city map with a few long-distance entries: the Pune-Mumbai Highway at about {D['Pune-Mumbai Highway']} km, the Pune-Mumbai Expressway at about {D['Pune-Mumbai Expressway']} km, the airport at about {D['Airport']} km and Hinjewadi IT Park at about {D['Hinjewadi IT Park']} km.",
     daily=f"For a buyer from elsewhere in Pune, the chart's long-distance entries are the Pune-Mumbai Highway at about {D['Pune-Mumbai Highway']} km, the Pune-Mumbai Expressway at about {D['Pune-Mumbai Expressway']} km, the airport at about {D['Airport']} km and Hinjewadi IT Park at about {D['Hinjewadi IT Park']} km. Spine Road is listed at about {D['Spine Road']} km and the proposed 90 m ring road at about {D['Proposed 90 m ring road']} km. The brochure says nothing about the rest of Pune, so check any other part of the city yourself.",
     steps=["Set your current area or workplace as the start and The Forestia as the end, at your own leaving hour.", "Check the airport and Hinjewadi routes if you travel or work in those directions.", "Compare the result with a project closer to your workplace before you decide that Chikhali is the right side of the city."],
     asks=["Ask the relationship manager which parts of Pune buyers at the project are coming from, then judge whether your route resembles theirs.", "Ask for the status of the proposed ring road in writing, because the chart calls it proposed, not built."],
@@ -165,7 +165,7 @@ for kind, lowest in (("2 BHK", MIN2), ("3 BHK", MIN3)):
               "Test the route from your own address at your own hour before you decide."]
         body = f"""
 <h2 id="why">{kind} flats for buyers in {nm}</h2>
-<p>{BHK_NOTE[kind]} This page is for buyers who search for {kind} flats in {nm} and want to see how The Forestia, in Chikhali on Dehu-Alandi Road, relates to where they live or work. The project is a RERA-registered development ({RERA}) by {C.DEV}. It is not inside {nm} itself.</p>
+<p>{BHK_NOTE[kind]} This page is for buyers who search for {kind} flats in {nm} and want to see how The Forestia, in Chikhali, relates to where they live or work. The project is a RERA-registered development ({RERA}) by {C.DEV}. It is not inside {nm} itself.</p>
 {type_block(kind, key)}
 <h2 id="from">From {nm}: what the chart says</h2>
 <p>{p['daily']}</p>
@@ -272,7 +272,7 @@ for b in (65, 70, 80):
         tk = [story.split(". ")[0] + ".", f"Prices are the total values on the developer's cost sheet, not all-in figures.", p["daily"].split(". ")[0] + ".", "Ask what is added on top of the total value before you call it within budget."]
         body = f"""
 <h2 id="fit">What fits under ₹{b} lakh</h2>
-<p>This page is for buyers searching for flats under ₹{b} lakh in {nm}. The only project covered is The Forestia, in Chikhali on Dehu-Alandi Road, RERA {RERA}. The developer's cost sheet gives a total value for each home, and the table shows which ones come in under ₹{b} lakh.</p>
+<p>This page is for buyers searching for flats under ₹{b} lakh in {nm}. The only project covered is The Forestia, in Chikhali, RERA {RERA}. The developer's cost sheet gives a total value for each home, and the table shows which ones come in under ₹{b} lakh.</p>
 {tbl}
 <p>{story}</p>
 <h2 id="addons">Read the total value carefully</h2>
@@ -292,7 +292,7 @@ g("flats-under-1-crore-in-pune", "budget",
   [story.split(". ")[0] + ".", "Every home at The Forestia is under ₹1 crore on the developer's cost sheet.", "Prices are total values on the cost sheet, not all-in figures.", "Ask for the all-in cost and the possession date in writing."],
   f"""
 <h2 id="fit">What fits under ₹1 crore</h2>
-<p>This page is for buyers searching for flats under ₹1 crore in Pune. The only project covered is The Forestia, in Chikhali on Dehu-Alandi Road, RERA {RERA}. Every home on the developer's cost sheet comes in under ₹1 crore.</p>
+<p>This page is for buyers searching for flats under ₹1 crore in Pune. The only project covered is The Forestia, in Chikhali, RERA {RERA}. Every home on the developer's cost sheet comes in under ₹1 crore.</p>
 {tbl}
 <p>{story}</p>
 <h2 id="choose">Choosing between the homes</h2>

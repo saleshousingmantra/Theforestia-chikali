@@ -32,7 +32,7 @@ def stat(g):
     if g["cat"] == "tool":
         return "Free calculator  \u00b7  illustrative figures"
     if g["cat"] == "locality" or g["cat"] == "topic":
-        return "Dehu-Alandi Road, Chikhali, Pune"
+        return "Chikhali, Pune"
     if g["cat"] == "amen":
         return "30+ amenities  \u00b7  pool, gyms, rooftop"
     return "2 & 3 BHK  \u00b7  Chikhali, Pune"

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""All facts and shared structures for The Forestia, Chikhali (Dehu-Alandi Road), Pune.
+"""All facts and shared structures for The Forestia, Chikhali, Pune.
 
 Facts come only from the project's coffee-table brochure ("Coffeetable Dec - The Forestia") shared by the sales team:
 project summary, amenity lists, unit plans (room sizes and areas), retail layout, location chart and the developer pages.
@@ -44,7 +44,7 @@ def inr(n):
         parts.insert(0, head)
     return "\u20b9" + ",".join(parts + [tail])
 
-ADDRESS = "S. No. 741, near Santpeeth School, off Dehu-Alandi Road, Patil Nagar, Chikhali, Pune 411062"
+ADDRESS = "S. No. 741, near Santpeeth School, Patil Nagar, Chikhali, Pune 411062"
 MAPQ = "The Forestia Chikhali Pune"            # TODO: replace with the verified map pin when confirmed
 MAPLINK = "https://www.google.com/maps/search/?api=1&query=" + quote_plus("The Forestia Chikhali Pune")
 GEO = None                                      # TODO: latitude and longitude of the project once confirmed
@@ -116,7 +116,7 @@ def ppsf(*a):   # kept for the shared build code; there are no prices to divide
 
 FAQ = [
     ("Where is The Forestia located?",
-     "The Forestia is on Dehu-Alandi Road in Chikhali, Pune. The site address printed in the brochure is " + ADDRESS + ".",
+     "The Forestia is in Chikhali, Pune. The site address printed in the brochure is " + ADDRESS + ".",
      "/blog/locality/living-in-chikhali-pune/", "Read about living in Chikhali."),
     ("Who is building The Forestia?",
      "The Forestia is a project by Splendid Prestige Pro LLP, with Housing Mantra named as strategic partner in the brochure.",
@@ -140,7 +140,7 @@ FAQ = [
      "The brochure does not state a possession date. Check the date declared on the project's MahaRERA registration and ask for it in writing.",
      "/blog/buying-guides/new-launch-flat-buying-checklist/", "Read the buying checklist."),
     ("What is The Forestia Pune?",
-     "The Forestia Pune, also searched as Splendid Prestige The Forestia or The Forestia Chikhali, is a residential project with 2 BHK and 3 BHK homes and retail shops on Dehu-Alandi Road, Chikhali, Pune, by Splendid Prestige Pro LLP.",
+     "The Forestia Pune, also searched as Splendid Prestige The Forestia or The Forestia Chikhali, is a residential project with 2 BHK and 3 BHK homes and retail shops in Chikhali, Pune, by Splendid Prestige Pro LLP.",
      "/blog/the-forestia/the-forestia-overview/", "Read the project overview."),
     ("What is near The Forestia?",
      "The developer's location chart lists the bus stand at about 500 m, the Pune-Nashik Highway at about 1.6 km, DMart Moshi at about 4.1 km, Bhosari MIDC and Talawade IT Park at about 5 km each, and Sterling School at about 4.5 km. These are approximate figures from the developer.",

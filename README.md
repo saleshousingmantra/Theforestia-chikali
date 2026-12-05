@@ -1,6 +1,6 @@
 # The Forestia Chikhali: website
 
-Static site for The Forestia, Dehu-Alandi Road, Chikhali, Pune. Generated from `scripts/` (same pipeline as the other Housing Mantra project sites).
+Static site for The Forestia, Chikhali, Pune. Generated from `scripts/` (same pipeline as the other Housing Mantra project sites).
 
 Build: `bash scripts/build_all.sh` (needs Pillow, bs4, Inter OTF fonts, and `esbuild`/`purgecss` in `$TOOLS/node_modules`). Audits: `python3 scripts/audit_seo.py`, `python3 scripts/audit_deep.py`, `python3 scripts/qa.py`.
 
