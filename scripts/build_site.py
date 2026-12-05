@@ -427,7 +427,7 @@ def price_products():
 
 def home():
     title = "The Forestia Chikhali, Pune | 2 & 3 BHK, Dehu-Alandi Road"
-    desc = "The Forestia at Chikhali, Pune: 2 & 3 BHK homes of 741–904 sq ft carpet on Dehu-Alandi Road, 2 acres, 3 towers of 21 floors, 30+ amenities and shops."
+    desc = "The Forestia Pune by Splendid Prestige: 2 & 3 BHK homes of 741–904 sq ft carpet at Chikhali, Dehu-Alandi Road, 2 acres, 3 towers, 30+ amenities."
     faq_ld = {"@type": "FAQPage", "@id": DOMAIN + "/#faq", "mainEntity": [{"@type": "Question", "name": f[0], "acceptedAnswer": {"@type": "Answer", "text": f[1] + (" " + f[3] if len(f) > 2 else "")}} for f in FAQ]}
     proj = DOMAIN + "/#residence"
     amen = list(AMEN_ICONS)
@@ -436,7 +436,7 @@ def home():
         aid = DOMAIN + "/#apt-" + x["g"].split()[0].lower() + "-bhk"
         apts.append({"@type": "Apartment", "@id": aid, "name": f'{x["g"]} at {SHORT}', "numberOfBedrooms": x["beds"],
                      "floorSize": {"@type": "QuantitativeValue", "minValue": x["lo"], "maxValue": x["hi"], "unitCode": "FTK", "unitText": "sq ft (total carpet area)"}})
-    resid = {"@type": ["ApartmentComplex", "Residence"], "@id": proj, "name": SHORT, "alternateName": [NAME, "The Forestia Pune", "The Forestia Dehu-Alandi Road"],
+    resid = {"@type": ["ApartmentComplex", "Residence"], "@id": proj, "name": SHORT, "alternateName": [NAME, "The Forestia", "The Forestia Pune", "Splendid Prestige The Forestia", "The Forestia Dehu-Alandi Road"],
              "description": f"{NAME} by {DEV}: a residential project on Dehu-Alandi Road, Chikhali, Pune with 2 BHK and 3 BHK homes, retail shops and 30+ amenities, on 2 acres with 3 towers of 21 floors.",
              "url": DOMAIN + "/", "image": [OG],
              "address": {"@type": "PostalAddress", "streetAddress": ADDRESS, "addressLocality": "Chikhali, Pune", "addressRegion": "Maharashtra", "postalCode": "411062", "addressCountry": "IN"},
@@ -448,7 +448,7 @@ def home():
         resid["geo"] = {"@type": "GeoCoordinates", "latitude": GEO[0], "longitude": GEO[1]}
     ld = [{"@context": "https://schema.org", "@graph": [
         org(),
-        {"@type": "WebSite", "@id": DOMAIN + "/#website", "url": DOMAIN + "/", "name": NAME, "alternateName": [SHORT, "The Forestia Pune"], "inLanguage": "en-IN", "publisher": {"@id": ORG_ID}},
+        {"@type": "WebSite", "@id": DOMAIN + "/#website", "url": DOMAIN + "/", "name": NAME, "alternateName": [SHORT, "The Forestia", "The Forestia Pune", "Splendid Prestige The Forestia"], "inLanguage": "en-IN", "publisher": {"@id": ORG_ID}},
         {"@type": ["WebPage", "RealEstateListing"], "@id": DOMAIN + "/#webpage", "url": DOMAIN + "/", "name": title, "isPartOf": {"@id": DOMAIN + "/#website"}, "about": {"@id": proj},
          "primaryImageOfPage": {"@id": DOMAIN + "/#img-hero"}, "inLanguage": "en-IN", "datePosted": TODAY},
         resid, *apts, *price_products(),
@@ -554,7 +554,7 @@ def home():
 <section class="section alt" id="overview" aria-labelledby="overviewTitle"><div class="container">
   <h2 id="overviewTitle" class="section-title rv">{NAME} <span class="hl">Project Overview</span></h2>
   <div class="overview single rv"><div class="ov-text">
-    <p>{NAME} is a residential project by <strong>{DEV}</strong> on <strong>Dehu-Alandi Road in Chikhali, Pune</strong>. The brochure describes a 2-acre development with 3 towers of 21 floors, 5 wings, 2 BHK and 3 BHK homes, retail shops and 30+ amenities, under the line "Live Exotic. Live Forestia."</p>
+    <p>{NAME} is a residential project by <strong>{DEV}</strong> on <strong>Dehu-Alandi Road in Chikhali, Pune</strong>. People also search for it as The Forestia Pune or Splendid Prestige The Forestia. The brochure describes a 2-acre development with 3 towers of 21 floors, 5 wings, 2 BHK and 3 BHK homes, retail shops and 30+ amenities, under the line "Live Exotic. Live Forestia."</p>
     <p>The towers are set among forest-style landscaping, with a swimming pool, a clubhouse, a jungle-themed play zone and a rooftop level with a stargazing deck, an amphitheatre and a library. The retail layout shows 18 shops along the road. Read the full <a href="/blog/the-forestia/the-forestia-overview/">project overview</a>.</p>
     <p>The MahaRERA registration number is <strong>{RERA_NO}</strong>. The brochure does not state a possession date, so please ask the sales team for it in writing before you pay any token.</p>
   </div></div>
