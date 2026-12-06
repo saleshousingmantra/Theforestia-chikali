@@ -1,15 +1,15 @@
 {
 "/": {
-"date": "2026-12-05",
-"hash": "48e050d4f0acf56dc92afc6c8c95691c"
+"date": "2026-12-06",
+"hash": "883a32fa28510e8d289f73a0f8adb17d"
 },
 "/about/": {
 "date": "2026-12-05",
 "hash": "d23f9babe4f50fa4fe8547201fe6a155"
 },
 "/blog/": {
-"date": "2026-12-05",
-"hash": "c2de9bfad6aaf3cf7f9d16dde6c058d1"
+"date": "2026-12-06",
+"hash": "d605130c99ecb2d2080232b70d845366"
 },
 "/blog/amenity-guides/": {
 "date": "2026-12-05",
@@ -36,12 +36,16 @@
 "hash": "b1c407b3a3c77a3cb87d738ebd10ac52"
 },
 "/blog/buying-guides/": {
-"date": "2026-12-05",
-"hash": "51b60ae19946584789a2efc172ea7769"
+"date": "2026-12-06",
+"hash": "3e8e92ec1430033779a1027dc635e53c"
 },
 "/blog/buying-guides/2-bhk-vs-3-bhk-the-forestia/": {
 "date": "2026-12-05",
 "hash": "750ebe0319c4e90427a83522e1ff6158"
+},
+"/blog/buying-guides/how-to-check-maharera-registration-step-by-step/": {
+"date": "2026-12-06",
+"hash": "940bb8682b9d4faae33be9033e233cfd"
 },
 "/blog/buying-guides/how-to-read-a-flat-cost-sheet/": {
 "date": "2026-12-05",
@@ -64,8 +68,8 @@
 "hash": "6aaba11a3325f319047ce265160e141d"
 },
 "/blog/chikhali-flat-guides/": {
-"date": "2026-12-05",
-"hash": "1c3e2d24add4da4d3b6ceb42a693c2ea"
+"date": "2026-12-06",
+"hash": "275afc1bd81e3484f9e12a443acaff43"
 },
 "/blog/chikhali-flat-guides/flats-in-chikhali-pune/": {
 "date": "2026-12-05",
@@ -80,8 +84,12 @@
 "hash": "c55ed5e14cb4329253a48f34debb97db"
 },
 "/blog/chikhali-flat-guides/home-loan-checklist-for-a-chikhali-flat/": {
-"date": "2026-12-05",
-"hash": "cf37a86585bf608ad5de838efece58b4"
+"date": "2026-12-06",
+"hash": "897b24dfeee2b7ba15c4ce9544bdd1fb"
+},
+"/blog/chikhali-flat-guides/living-near-the-industrial-belt-in-chikhali/": {
+"date": "2026-12-06",
+"hash": "35ac7403b7ac0addf89274be726f16f8"
 },
 "/blog/chikhali-flat-guides/the-forestia-brochure/": {
 "date": "2026-12-05",
@@ -132,16 +140,16 @@
 "hash": "ee66c6472cc1f482cd0f1a41a3c70a28"
 },
 "/blog/locality/": {
-"date": "2026-12-05",
-"hash": "0c56736e68ab824c1bc4d278c8a86398"
+"date": "2026-12-06",
+"hash": "0bf5547e45611c067cae54e291d2ffab"
 },
 "/blog/locality/chikhali-airport-expressway-and-highway-connectivity/": {
-"date": "2026-12-05",
-"hash": "998defa287a74de9535407956583498c"
+"date": "2026-12-06",
+"hash": "df634172255cd2fdb639c2ea8b125b05"
 },
 "/blog/locality/chikhali-to-pimpri-chinchwad-distances/": {
-"date": "2026-12-05",
-"hash": "88e0ec0c960342b71b5a2db31f0a701e"
+"date": "2026-12-06",
+"hash": "5a091504bbfe3e21480f487eb9649bc6"
 },
 "/blog/locality/colleges-near-chikhali-by-distance/": {
 "date": "2026-12-05",
@@ -152,8 +160,8 @@
 "hash": "09369e491418c54d18c3590976af249a"
 },
 "/blog/locality/hospitals-near-chikhali-by-distance/": {
-"date": "2026-12-05",
-"hash": "63de2589aea5e8bf14715bc1f6953ae2"
+"date": "2026-12-06",
+"hash": "e6bdfd76da5935cda39f2781e52a761e"
 },
 "/blog/locality/jobs-and-industrial-areas-near-chikhali/": {
 "date": "2026-12-05",
@@ -162,6 +170,14 @@
 "/blog/locality/living-in-chikhali-pune/": {
 "date": "2026-12-05",
 "hash": "82e72b14f2327a91fb3c0e29c3bc8f0e"
+},
+"/blog/locality/malls-cinemas-and-shopping-near-chikhali/": {
+"date": "2026-12-06",
+"hash": "d706e0bc27a99c308cab2ec2407ec32e"
+},
+"/blog/locality/patil-nagar-chikhali-forestia-address/": {
+"date": "2026-12-06",
+"hash": "a6f127e2a571fd33d4736847b721d5a3"
 },
 "/blog/locality/schools-colleges-and-hospitals-near-chikhali/": {
 "date": "2026-12-05",
@@ -212,7 +228,7 @@
 "hash": "e383a412ea492601f23196dbd70e264f"
 },
 "/sitemap/": {
-"date": "2026-12-05",
-"hash": "c2ac8fc1f1e7705e84038338e00d0b97"
+"date": "2026-12-06",
+"hash": "bf2d3c5a8d0174fe69d8cf2b41171af2"
 }
 }
