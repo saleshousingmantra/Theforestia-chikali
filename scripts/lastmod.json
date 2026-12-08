@@ -1,15 +1,15 @@
 {
 "/": {
-"date": "2026-12-07",
-"hash": "c2b439426813ceea2ddbe46cb8d71b95"
+"date": "2026-12-08",
+"hash": "46d3319d5cf723fce86f2f4765a601d4"
 },
 "/about/": {
 "date": "2026-12-05",
 "hash": "d23f9babe4f50fa4fe8547201fe6a155"
 },
 "/blog/": {
-"date": "2026-12-07",
-"hash": "9b15ee8532a5996c6f15c381650516d5"
+"date": "2026-12-08",
+"hash": "7dafdfbbbfb36a5b3017945dfb4c6ffb"
 },
 "/blog/amenity-guides/": {
 "date": "2026-12-05",
@@ -36,8 +36,8 @@
 "hash": "b1c407b3a3c77a3cb87d738ebd10ac52"
 },
 "/blog/buying-guides/": {
-"date": "2026-12-07",
-"hash": "c5cebb217abae716895b02a3115cf80b"
+"date": "2026-12-08",
+"hash": "1980c2861d8417f00167fa8ae3a9d225"
 },
 "/blog/buying-guides/2-bhk-vs-3-bhk-the-forestia/": {
 "date": "2026-12-05",
@@ -52,12 +52,16 @@
 "hash": "fd1c78aa920a1a39c7b7719cc97e55cd"
 },
 "/blog/buying-guides/first-time-home-buyer-guide-pune/": {
-"date": "2026-12-07",
-"hash": "719f69b738600c904c39e6e43319d478"
+"date": "2026-12-08",
+"hash": "7089392289f8be8dbb4fce05520d1bb5"
 },
 "/blog/buying-guides/how-to-check-maharera-registration-step-by-step/": {
 "date": "2026-12-07",
 "hash": "6591b419832d7a3c863f3d853b6ca13b"
+},
+"/blog/buying-guides/how-to-compare-two-new-launch-projects/": {
+"date": "2026-12-08",
+"hash": "64bf968d610687ea834ecc6a28c54c63"
 },
 "/blog/buying-guides/how-to-read-a-flat-cost-sheet/": {
 "date": "2026-12-05",
@@ -120,8 +124,8 @@
 "hash": "a9021ef458756c2186b68abb231f61b1"
 },
 "/blog/floor-plans/": {
-"date": "2026-12-05",
-"hash": "902c40186a730bd750ac3c3aff4f7b10"
+"date": "2026-12-08",
+"hash": "02281aa9949bada3a5f35770649a3ea0"
 },
 "/blog/floor-plans/2-bhk-floor-plans-the-forestia/": {
 "date": "2026-12-05",
@@ -151,6 +155,18 @@
 "date": "2026-12-05",
 "hash": "8dd910c1e6ab725156554ac9bb369efa"
 },
+"/blog/floor-plans/furnishing-a-741-sq-ft-2-bhk-the-forestia/": {
+"date": "2026-12-08",
+"hash": "37a8f1234c1a57bea96a0cb627647830"
+},
+"/blog/floor-plans/furnishing-the-904-sq-ft-3-bhk-the-forestia/": {
+"date": "2026-12-08",
+"hash": "b0d8bcd787d9a8e8b1f6aadd1345135f"
+},
+"/blog/floor-plans/sit-out-and-dry-balcony-explained-the-forestia/": {
+"date": "2026-12-08",
+"hash": "a7e15ce153a499434aedecc3e3319857"
+},
 "/blog/floor-plans/typical-floor-layout-the-forestia/": {
 "date": "2026-12-05",
 "hash": "ee66c6472cc1f482cd0f1a41a3c70a28"
@@ -164,8 +180,8 @@
 "hash": "df634172255cd2fdb639c2ea8b125b05"
 },
 "/blog/locality/chikhali-to-pimpri-chinchwad-distances/": {
-"date": "2026-12-07",
-"hash": "1169f5e82775723e53c5f58ab15e80a4"
+"date": "2026-12-08",
+"hash": "a281c85ad01c03817345a215d295f9f3"
 },
 "/blog/locality/colleges-near-chikhali-by-distance/": {
 "date": "2026-12-05",
@@ -244,7 +260,7 @@
 "hash": "e383a412ea492601f23196dbd70e264f"
 },
 "/sitemap/": {
-"date": "2026-12-07",
-"hash": "5f849565bb929682227579fe4f03d00c"
+"date": "2026-12-08",
+"hash": "aa7c0dc21213cbf1f594c9537a71050e"
 }
 }
