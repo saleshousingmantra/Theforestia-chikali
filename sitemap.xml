@@ -1,13 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://theforestia.com/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://theforestia.com/blog/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://theforestia.com/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://theforestia.com/blog/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://theforestia.com/blog/the-forestia/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://theforestia.com/blog/locality/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://theforestia.com/blog/buying-guides/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://theforestia.com/blog/floor-plans/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://theforestia.com/blog/amenity-guides/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://theforestia.com/blog/calculators/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://theforestia.com/blog/home-types-by-area/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://theforestia.com/blog/flats-by-budget/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://theforestia.com/blog/flats-by-area/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://theforestia.com/blog/chikhali-flat-guides/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://theforestia.com/blog/the-forestia/the-forestia-overview/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://theforestia.com/blog/the-forestia/the-forestia-price-and-cost-sheet/</loc><lastmod>2026-12-05</lastmod></url>
@@ -65,8 +68,13 @@
   <url><loc>https://theforestia.com/blog/amenity-guides/ev-charging-parking-and-power-backup-questions/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://theforestia.com/blog/amenity-guides/co-working-space-and-guest-room-the-forestia/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://theforestia.com/blog/amenity-guides/gazebo-aroma-garden-and-water-body-the-forestia/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://theforestia.com/blog/chikhali-flat-guides/living-near-the-industrial-belt-in-chikhali/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://theforestia.com/sitemap/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://theforestia.com/blog/chikhali-flat-guides/living-near-the-industrial-belt-in-chikhali/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://theforestia.com/blog/home-types-by-area/2-bhk-flats-in-moshi/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://theforestia.com/blog/home-types-by-area/2-bhk-flats-in-talawade/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://theforestia.com/blog/flats-by-budget/flats-under-65-lakh-in-chikhali/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://theforestia.com/blog/flats-by-budget/flats-under-65-lakh-in-pimpri-chinchwad/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://theforestia.com/blog/flats-by-area/flats-in-moshi-near-chikhali/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://theforestia.com/sitemap/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://theforestia.com/about/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://theforestia.com/privacy-policy/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://theforestia.com/cookie-policy/</loc><lastmod>2026-12-05</lastmod></url>
