@@ -210,6 +210,8 @@ def footer(blog=False):
         cta = f'''<div class="footer-cta"><a href="{TEL}" data-config-phone data-open-modal data-intent="call" class="btn btn-gold btn-sm">{ic("phone")}Call Now</a>
 <button type="button" class="btn btn-outline-light btn-sm" data-open-modal data-intent="whatsapp">{ic("whatsapp")}WhatsApp</button>
 <button type="button" class="btn btn-outline-light btn-sm" data-open-modal>{ic("file")}Brochure</button></div>'''
+    disc = ("Images are for representation only. Plans, specifications, amenities and prices are indicative and subject to change as per approvals. Map links, distances and travel times are approximate." if not blog else
+            "Information in these guides is indicative and for general guidance only. Plans, specifications, amenities and prices are subject to change as per approvals. Map links and distances are approximate.")
     return f"""<footer class="site-footer"><div class="container footer-inner">
 {brand("footer-brand")}
 <p class="footer-tag">by {DEV}</p>
@@ -218,6 +220,7 @@ def footer(blog=False):
 <nav class="footer-links" aria-label="Footer">{links}</nav>
 {cta}
 <a class="footer-rera txt" href="https://maharera.maharashtra.gov.in/" target="_blank" rel="noopener"><span><small>{ic("shield")}MahaRERA Reg. No.</small><strong>{RERA_NO}</strong><small class="rera-site">maharera.maharashtra.gov.in</small></span></a>
+<p class="disclaimer"><strong>Disclaimer:</strong> {disc}</p>
 <p class="copy">&copy; <span id="year">2026</span> {NAME}. All rights reserved.</p>
 </div></footer>"""
 
@@ -456,7 +459,7 @@ def home():
         {"@type": "ItemList", "name": f"{NAME} project pages", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": g_["title"], "url": DOMAIN + guide_path(g_)} for i, g_ in enumerate([x for x in GUIDES if x["cat"] == "project"])]},
         crumbs([("Pune Real Estate", "/"), ("Chikhali", "/"), (NAME, "/")]),
         faq_ld]}]
-    h = head(title, desc, "/", ld)
+    h = head(title, desc, "/", ld, preload='<link rel="preload" as="image" href="/images/project/forest-mist-800.webp" imagesrcset="/images/project/forest-mist-480.webp 480w, /images/project/forest-mist-640.webp 640w, /images/project/forest-mist-800.webp 800w, /images/project/forest-mist.webp 1600w" imagesizes="100vw" fetchpriority="high">\n')
     chev = ic("chevron", "ic chev")
 
     cards = "".join(f"""<button type="button" class="price-card rv" data-open-modal data-plan="{c[1]}"><span class="pc-ic">{ic("bed")}</span>
