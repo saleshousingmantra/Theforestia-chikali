@@ -1,19 +1,19 @@
 {
 "/": {
-"date": "2026-12-14",
-"hash": "4e831d9d5736acfebe26b7ffdb53f750"
+"date": "2026-12-24",
+"hash": "def076196b9f55e80e54a54fca94a9de"
 },
 "/about/": {
 "date": "2026-12-11",
 "hash": "0bff72ba1dcd61736fbecc176b97e389"
 },
 "/blog/": {
-"date": "2026-12-14",
-"hash": "993e432dfe37a137d3210c700c92012a"
+"date": "2026-12-24",
+"hash": "b5f931ada0df3df49b3bc2abe8d710e9"
 },
 "/blog/amenity-guides/": {
-"date": "2026-12-11",
-"hash": "dae233ac46ff0f46fbee38a1fe116756"
+"date": "2026-12-24",
+"hash": "8a94fc7c8251636d2a4602451dcd1459"
 },
 "/blog/amenity-guides/co-working-space-and-guest-room-the-forestia/": {
 "date": "2026-12-11",
@@ -42,6 +42,10 @@
 "/blog/amenity-guides/swimming-pool-gyms-and-clubhouse-the-forestia/": {
 "date": "2026-12-11",
 "hash": "64076bedba8e0bad8f63276cf55e7545"
+},
+"/blog/amenity-guides/the-forestia-for-senior-citizens-and-grandparents/": {
+"date": "2026-12-24",
+"hash": "754edc0c4cd1ade32e194fe83d7efd65"
 },
 "/blog/amenity-guides/wellness-gardens-and-yoga-the-forestia/": {
 "date": "2026-12-11",
@@ -100,8 +104,8 @@
 "hash": "5e2e83c94fbf374622a289c68a9fe67c"
 },
 "/blog/chikhali-flat-guides/": {
-"date": "2026-12-11",
-"hash": "2371d75c7b63a6bdc210c204fca3e127"
+"date": "2026-12-24",
+"hash": "8682c23693b5f63245b1e6877a8906af"
 },
 "/blog/chikhali-flat-guides/flats-in-chikhali-pune/": {
 "date": "2026-12-11",
@@ -135,6 +139,10 @@
 "date": "2026-12-11",
 "hash": "2914ed2ec7ba962e33f3257af265a2bc"
 },
+"/blog/chikhali-flat-guides/working-from-home-near-talawade-it-park-the-forestia/": {
+"date": "2026-12-24",
+"hash": "6ab76584925e443df1ece24f13465c6a"
+},
 "/blog/flats-by-area/": {
 "date": "2026-12-12",
 "hash": "1d06d637aaa68f46340287615bb087fb"
@@ -152,8 +160,8 @@
 "hash": "97fe9c90c8063c5147a907537f37c9e2"
 },
 "/blog/flats-by-area/flats-in-pune-2-and-3-bhk-the-forestia/": {
-"date": "2026-12-14",
-"hash": "026b363991960642c68032e9759f4c5f"
+"date": "2026-12-24",
+"hash": "739f884f2d4f090ea8e7d8deb42f2019"
 },
 "/blog/flats-by-area/flats-in-talawade-near-chikhali/": {
 "date": "2026-12-13",
@@ -388,7 +396,7 @@
 "hash": "a739138a16181d3f5bcb4d68abed3b2e"
 },
 "/sitemap/": {
-"date": "2026-12-14",
-"hash": "c33e4577020ea79bc2eed6ab9c97e770"
+"date": "2026-12-24",
+"hash": "b05a0dabddd2bcf293ac4c3e52c5a6ca"
 }
 }

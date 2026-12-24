@@ -179,3 +179,4 @@ import guides_tools  # noqa: E402,F401
 import guides_more_a  # noqa: E402,F401
 import guides_more_b  # noqa: E402,F401
 import guides_seo  # noqa: E402,F401
+import guides_dec25  # noqa: E402,F401
